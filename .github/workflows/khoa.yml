@@ -1,0 +1,25 @@
+name: Kiểm tra khoá
+on:
+  push:
+    branches: [khoa]
+permissions: { contents: write }
+jobs:
+  khoa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Thử từng khoá
+        env: { GAME_KEY: "${{ secrets.GAME_KEY }}", ASC_KEY_ID: "${{ secrets.APPSTORE_KEY_ID }}", ASC_ISSUER_ID: "${{ secrets.APPSTORE_ISSUER_ID }}", ASC_P8: "${{ secrets.APPSTORE_API_KEY_P8 }}" }
+        run: |
+          K=/tmp/ket-qua.txt
+          for v in GAME_KEY ASC_KEY_ID ASC_ISSUER_ID ASC_P8; do [ -n "${!v}" ] && echo "$v: co" >> $K || echo "$v: THIEU" >> $K; done
+          printf '%s\n' "$GAME_KEY" | tr -d '\r' > /tmp/m.pem; openssl smime -decrypt -binary -inform DER -in thu.p7m -inkey /tmp/m.pem > /tmp/o.txt 2>/dev/null && grep -q "khoa dung" /tmp/o.txt && echo "GAME_KEY mo duoc goi: dung" >> $K || echo "GAME_KEY mo goi: SAI" >> $K; rm -f /tmp/m.pem
+          [[ "$(echo $ASC_KEY_ID)" =~ ^[A-Z0-9]{10}$ ]] && echo "Key ID dung dang" >> $K || echo "Key ID SAI DANG (can 10 ky tu chu va so)" >> $K
+          [[ "$(echo $ASC_ISSUER_ID)" =~ ^[0-9a-fA-F-]{36}$ ]] && echo "Issuer ID dung dang" >> $K || echo "Issuer ID SAI DANG" >> $K
+          printf '%s\n' "$ASC_P8" | openssl pkey -noout 2>/dev/null && echo "File p8 doc duoc" >> $K || echo "File p8 KHONG DOC DUOC" >> $K
+          node tools/asc.mjs > /tmp/a.txt 2>&1 && cat /tmp/a.txt >> $K || { echo "App Store Connect: HONG" >> $K; grep -m2 "Error" /tmp/a.txt >> $K || true; }
+          for v in "$ASC_KEY_ID" "$ASC_ISSUER_ID"; do [ -n "$v" ] && sed -i "s/$v/***/g" $K; done; cat $K
+      - name: Ghi kết quả
+        run: |
+          mkdir /tmp/r; cp /tmp/ket-qua.txt /tmp/r/; cd /tmp/r; echo "${{ github.sha }}" >> ket-qua.txt; git init -q -b khoa-log; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Kết quả"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" khoa-log
