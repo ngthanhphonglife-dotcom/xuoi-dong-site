@@ -19,6 +19,7 @@ jobs:
           [[ "$(echo $ASC_ISSUER_ID)" =~ ^[0-9a-fA-F-]{36}$ ]] && echo "Issuer ID dung dang" >> $K || echo "Issuer ID SAI DANG" >> $K
           printf '%s\n' "$ASC_P8" | openssl pkey -noout 2>/dev/null && echo "File p8 doc duoc" >> $K || echo "File p8 KHONG DOC DUOC" >> $K
           node tools/asc.mjs > /tmp/a.txt 2>&1 && cat /tmp/a.txt >> $K || { echo "App Store Connect: HONG" >> $K; grep -m2 "Error" /tmp/a.txt >> $K || true; }
+          node tools/do.mjs >> $K 2>&1 || true
           for v in "$ASC_KEY_ID" "$ASC_ISSUER_ID"; do [ -n "$v" ] && sed -i "s/$v/***/g" $K; done; cat $K
       - name: Ghi kết quả
         run: |
