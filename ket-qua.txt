@@ -1,0 +1,14 @@
+GAME_KEY: co
+ASC_KEY_ID: co
+ASC_ISSUER_ID: co
+ASC_P8: co
+GAME_KEY mo duoc goi: dung
+Key ID dung dang
+Issuer ID dung dang
+File p8 doc duoc
+Đã có app trên App Store Connect
+app: Xuôi Dòng: Chèo Ghe Việt Nam vi xuoidong01
+ban 4 VALID ma hoa: false
+noi bo: READY_FOR_BETA_TESTING | ben ngoai: READY_FOR_BETA_SUBMISSION
+chua co nhom nguoi thu
+cfee4c09203e1d8e337a1255c5afe073072fe999
