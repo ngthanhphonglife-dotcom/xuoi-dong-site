@@ -56,8 +56,21 @@ final class GameController: UIViewController, WKNavigationDelegate, WKScriptMess
         c.allowsInlineMediaPlayback = true
         c.mediaTypesRequiringUserActionForPlayback = []
         c.preferences.isTextInteractionEnabled = false
+        // Cho game biết ngôn ngữ máy, tiến trình đã giữ trên iCloud, và máy có rung hay không
+        let u = c.userContentController
+        u.add(self, name: "luu")
+        u.add(self, name: "rung")
+        cloud.synchronize()
+        u.addUserScript(WKUserScript(source: "window.XDLANG=\(js(Locale.preferredLanguages.first ?? "en"));window.XDRUNG=\(UIDevice.current.userInterfaceIdiom == .phone);window.XDMAY=\(js(saved()));", injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        NotificationCenter.default.addObserver(forName: NSUbiquitousKeyValueStore.didChangeExternallyNotification, object: cloud, queue: .main) { [weak self] _ in
+            guard let self = self else { return }
+            self.web.evaluateJavaScript("window.xdMay&&xdMay(\(self.js(self.saved())))")
+        }
         #if DEBUG
         c.userContentController.add(self, name: "log")
+        if let i = ProcessInfo.processInfo.arguments.firstIndex(of: "-xdpf"), ProcessInfo.processInfo.arguments.count > i + 1 {
+            c.userContentController.addUserScript(WKUserScript(source: "window.XDPF=" + ProcessInfo.processInfo.arguments[i + 1], injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        }
         c.userContentController.addUserScript(WKUserScript(source: "addEventListener('error',e=>webkit.messageHandlers.log.postMessage('LOI '+e.message+' dong '+e.lineno));addEventListener('unhandledrejection',e=>webkit.messageHandlers.log.postMessage('LOI '+e.reason));window.XDLOG=t=>webkit.messageHandlers.log.postMessage(String(t))", injectionTime: .atDocumentStart, forMainFrameOnly: true))
         #endif
         web = WKWebView(frame: view.bounds, configuration: c)
@@ -78,7 +91,37 @@ final class GameController: UIViewController, WKNavigationDelegate, WKScriptMess
     func webView(_ v: WKWebView, decidePolicyFor a: WKNavigationAction, decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
         decisionHandler(a.request.url?.scheme == "xuoidong" ? .allow : .cancel)
     }
-    func userContentController(_ u: WKUserContentController, didReceive m: WKScriptMessage) { NSLog("XDLOG %@", String(describing: m.body)) }
+    // ---- iCloud: chỉ giữ tiến trình chơi, trong iCloud riêng của người chơi. Không có iCloud thì game vẫn lưu trên máy như thường
+    private let cloud = NSUbiquitousKeyValueStore.default
+    private func saved() -> [String: String] {
+        cloud.dictionaryRepresentation.reduce(into: [:]) { o, e in if e.key.hasPrefix("xuoidong"), let v = e.value as? String { o[e.key] = v } }
+    }
+    private func js(_ v: Any) -> String {
+        guard let d = try? JSONSerialization.data(withJSONObject: v, options: .fragmentsAllowed), let s = String(data: d, encoding: .utf8) else { return "null" }
+        return s
+    }
+    // ---- Rung nhẹ: khua chèo, nhặt đồ, gõ chiêng, thắp đèn
+    private let soft = UIImpactFeedbackGenerator(style: .soft), light = UIImpactFeedbackGenerator(style: .light), medium = UIImpactFeedbackGenerator(style: .medium)
+    private func rung(_ k: String) {
+        switch k {
+        case "n": soft.impactOccurred(intensity: 0.4)
+        case "l": light.impactOccurred(intensity: 0.7)
+        case "v": medium.impactOccurred(intensity: 0.6)
+        case "g": medium.impactOccurred(intensity: 0.95)
+        default:
+            soft.impactOccurred(intensity: 0.6)
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.16) { [weak self] in self?.soft.impactOccurred(intensity: 0.95) }
+        }
+    }
+    func userContentController(_ u: WKUserContentController, didReceive m: WKScriptMessage) {
+        switch m.name {
+        case "rung": if let k = m.body as? String { rung(k) }
+        case "luu":
+            for (k, v) in (m.body as? [String: String]) ?? [:] where k.hasPrefix("xuoidong") && v.utf8.count < 60_000 { cloud.set(v, forKey: k) }
+            cloud.synchronize()
+        default: NSLog("XDLOG %@", String(describing: m.body))
+        }
+    }
     #if DEBUG
     // Chỉ có trong bản thử trên máy giả lập: chạy đoạn JS truyền vào lúc mở app
     func webView(_ v: WKWebView, didFinish n: WKNavigation!) {

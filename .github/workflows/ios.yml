@@ -46,6 +46,7 @@ jobs:
           xcrun simctl boot $D; xcrun simctl bootstatus $D -b > /dev/null; xcrun simctl install $D "$APP"
           xcrun simctl spawn $D log stream --predicate 'eventMessage contains "XDLOG"' --style compact > /tmp/xd.txt 2>&1 & L=$!
           chay(){ n=$1; g=$2; shift 2; xcrun simctl terminate $D vn.xuoidong.game > /dev/null 2>&1 || true; xcrun simctl launch $D vn.xuoidong.game "$@" > /dev/null; sleep $g; xcrun simctl io $D screenshot --type=jpeg $LOG/$n.jpg > /dev/null 2>&1; }
+          if [ -f thu.sh ]; then . ./thu.sh; else
           chay 1-mo-app 30; chay 2-mo-lai 20
           if [ "${{ steps.prep.outputs.game }}" = yes ]; then
             for c in 1 2 3 4 5 6 7 8 9 10; do
@@ -55,6 +56,7 @@ jobs:
           if [ "${{ steps.prep.outputs.game }}" = yes ]; then
             chay 4-phim 48 -xdjs "const w=setInterval(()=>{if(!document.getElementById('ld').hidden)return;clearInterval(w);film();const u=setInterval(()=>{if(FT>19){clearInterval(u);XDLOG('phim mo dau '+FT.toFixed(1)+' giay, '+FP.length+' buu thiep');step=()=>{};filmStep=()=>{}}},100)},300)"
           fi
+          fi
           kill $L || true; grep XDLOG /tmp/xd.txt | sed 's/.*XDLOG/XDLOG/' | tail -60 >> $LOG/ket-qua.txt || true
       - name: Hỏi App Store Connect
         id: asc
@@ -63,7 +65,7 @@ jobs:
         run: |
           set -o pipefail; node tools/asc.mjs > /tmp/asc.txt 2>&1 && cat /tmp/asc.txt >> $LOG/ket-qua.txt || { grep -m3 "Error" /tmp/asc.txt >> $LOG/ket-qua.txt; echo "App Store Connect: HONG" >> $LOG/ket-qua.txt; exit 1; }
       - name: Ký và gửi TestFlight
-        if: ${{ steps.asc.outputs.app == 'yes' && steps.prep.outputs.game == 'yes' }}
+        if: ${{ steps.asc.outputs.app == 'yes' && steps.prep.outputs.game == 'yes' && hashFiles('thu.sh') == '' }}
         env: { ASC_KEY_ID: "${{ secrets.APPSTORE_KEY_ID }}", ASC_ISSUER_ID: "${{ secrets.APPSTORE_ISSUER_ID }}", ASC_P8: "${{ secrets.APPSTORE_API_KEY_P8 }}" }
         run: |
           mkdir -p "$RUNNER_TEMP/keys"; printf '%s\n' "$ASC_P8" > "$RUNNER_TEMP/keys/k.p8"
@@ -73,6 +75,17 @@ jobs:
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0"><dict><key>method</key><string>app-store-connect</string><key>destination</key><string>upload</string><key>teamID</key><string>Q3F37WBCVU</string><key>signingStyle</key><string>automatic</string><key>uploadSymbols</key><true/></dict></plist>
           P
+          # Ký tạm kèm quyền iCloud để bước xuất bản giữ lại quyền này
+          AP="$RUNNER_TEMP/App.xcarchive/Products/Applications/XuoiDong.app"
+          cat > "$RUNNER_TEMP/quyen.plist" <<P
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict><key>application-identifier</key><string>$TEAM_ID.vn.xuoidong.game</string><key>com.apple.developer.team-identifier</key><string>$TEAM_ID</string><key>com.apple.developer.ubiquity-kvstore-identifier</key><string>$TEAM_ID.vn.xuoidong.game</string></dict></plist>
+          P
+          codesign -f -s - --entitlements "$RUNNER_TEMP/quyen.plist" "$AP"
+          sed 's/<string>upload/<string>export/' "$RUNNER_TEMP/ex.plist" > "$RUNNER_TEMP/ex2.plist"
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" -exportPath "$RUNNER_TEMP/ra" -exportOptionsPlist "$RUNNER_TEMP/ex2.plist" -allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/keys/k.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" > /tmp/ra.txt 2>&1 || grep -iE "error" /tmp/ra.txt | head -12 >> $LOG/ket-qua.txt
+          mkdir -p /tmp/ipa && unzip -q "$RUNNER_TEMP"/ra/*.ipa -d /tmp/ipa && codesign -d --entitlements - --xml /tmp/ipa/Payload/XuoiDong.app 2>/dev/null | grep -q ubiquity-kvstore && echo "Quyen iCloud: co" >> $LOG/ket-qua.txt || { echo "Quyen iCloud: THIEU, dung lai" >> $LOG/ket-qua.txt; exit 1; }
           if xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" -exportOptionsPlist "$RUNNER_TEMP/ex.plist" -allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/keys/k.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" > /tmp/up.txt 2>&1; then echo "TESTFLIGHT: da gui ban so ${{ github.run_number }}" >> $LOG/ket-qua.txt; else echo "TESTFLIGHT: HONG" >> $LOG/ket-qua.txt; grep -iE "error" /tmp/up.txt | head -20 >> $LOG/ket-qua.txt; exit 1; fi
       - name: Ghi tóm tắt
         if: always()
