@@ -60,6 +60,8 @@ final class GameController: UIViewController, WKNavigationDelegate, WKScriptMess
         let u = c.userContentController
         u.add(self, name: "luu")
         u.add(self, name: "rung")
+        u.add(self, name: "anh")
+        u.add(self, name: "thuc")
         cloud.synchronize()
         u.addUserScript(WKUserScript(source: "window.XDLANG=\(js(Locale.preferredLanguages.first ?? "en"));window.XDRUNG=\(UIDevice.current.userInterfaceIdiom == .phone);window.XDMAY=\(js(saved()));", injectionTime: .atDocumentStart, forMainFrameOnly: true))
         NotificationCenter.default.addObserver(forName: NSUbiquitousKeyValueStore.didChangeExternallyNotification, object: cloud, queue: .main) { [weak self] _ in
@@ -100,6 +102,15 @@ final class GameController: UIViewController, WKNavigationDelegate, WKScriptMess
         guard let d = try? JSONSerialization.data(withJSONObject: v, options: .fragmentsAllowed), let s = String(data: d, encoding: .utf8) else { return "null" }
         return s
     }
+    // ---- Bưu thiếp, hình nền: mở bảng chia sẻ của máy, người chơi tự chọn lưu hay gửi
+    private func chiaSe(_ i: UIImage) {
+        guard presentedViewController == nil else { return }
+        let a = UIActivityViewController(activityItems: [i], applicationActivities: nil)
+        a.popoverPresentationController?.sourceView = view
+        a.popoverPresentationController?.sourceRect = CGRect(x: view.bounds.midX, y: view.bounds.midY, width: 1, height: 1)
+        a.popoverPresentationController?.permittedArrowDirections = []
+        present(a, animated: true)
+    }
     // ---- Rung nhẹ: khua chèo, nhặt đồ, gõ chiêng, thắp đèn
     private let soft = UIImpactFeedbackGenerator(style: .soft), light = UIImpactFeedbackGenerator(style: .light), medium = UIImpactFeedbackGenerator(style: .medium)
     private func rung(_ k: String) {
@@ -115,6 +126,8 @@ final class GameController: UIViewController, WKNavigationDelegate, WKScriptMess
     }
     func userContentController(_ u: WKUserContentController, didReceive m: WKScriptMessage) {
         switch m.name {
+        case "anh": if let s = m.body as? String, let d = Data(base64Encoded: s), let i = UIImage(data: d) { chiaSe(i) }
+        case "thuc": UIApplication.shared.isIdleTimerDisabled = (m.body as? Bool) ?? false
         case "rung": if let k = m.body as? String { rung(k) }
         case "luu":
             for (k, v) in (m.body as? [String: String]) ?? [:] where k.hasPrefix("xuoidong") && v.utf8.count < 60_000 { cloud.set(v, forKey: k) }
