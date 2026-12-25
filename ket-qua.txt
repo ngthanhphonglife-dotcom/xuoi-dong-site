@@ -1,0 +1,76 @@
+Xcode 26.6
+Build version 17F113
+GAME_KEY: co
+APPSTORE_KEY_ID: co
+APPSTORE_ISSUER_ID: co
+APPSTORE_API_KEY_P8: co
+Mo goi game: duoc
+Bien dich: duoc
+2026-12-25 06:09:42.269 appintentsmetadataprocessor[2250:10171] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+ 42M
+iPhone 17 Pro [26, 5]
+XDLOG chuong 4 talk 45 hinh/giay, am thanh running
+XDLOG chuong 4 talk 44 hinh/giay, am thanh running
+XDLOG chuong 4 talk 57 hinh/giay, am thanh running
+XDLOG chuong 4 talk 60 hinh/giay, am thanh running
+XDLOG chuong 4 talk 60 hinh/giay, am thanh running
+XDLOG chuong 4 talk 58 hinh/giay, am thanh running
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(5).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=4000;if(5==3)G.th=true;if(5==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(5==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(5==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(5==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(5==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(5==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(5==10){G.x=1
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(5).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=4000;if(5==3)G.th=true;if(5==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(5==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(5==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(5==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(5==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(5==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(5==10){G.x=13290;G.l=.12;G.stop=4;G.len=1;G.treo=1;G.trong=1;G.ngoi=1;G.vang=1;G.n=30}cam=G.x-VW*.4},1500))},300)" }
+XDLOG chuong 5 sail 39 hinh/giay, am thanh running
+XDLOG chuong 5 sail 57 hinh/giay, am thanh running
+XDLOG chuong 5 sail 43 hinh/giay, am thanh running
+XDLOG chuong 5 sail 59 hinh/giay, am thanh running
+XDLOG chuong 5 sail 60 hinh/giay, am thanh running
+XDLOG chuong 5 sail 60 hinh/giay, am thanh running
+XDLOG chuong 5 sail 60 hinh/giay, am thanh running
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(6).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=4400;if(6==3)G.th=true;if(6==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(6==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(6==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(6==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(6==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(6==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(6==10){G.x=1
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(6).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=4400;if(6==3)G.th=true;if(6==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(6==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(6==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(6==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(6==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(6==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(6==10){G.x=13290;G.l=.12;G.stop=4;G.len=1;G.treo=1;G.trong=1;G.ngoi=1;G.vang=1;G.n=30}cam=G.x-VW*.4},1500))},300)" }
+XDLOG chuong 6 sail 37 hinh/giay, am thanh running
+XDLOG chuong 6 sail 43 hinh/giay, am thanh running
+XDLOG chuong 6 sail 44 hinh/giay, am thanh running
+XDLOG chuong 6 sail 43 hinh/giay, am thanh running
+XDLOG chuong 6 sail 44 hinh/giay, am thanh running
+XDLOG chuong 6 sail 43 hinh/giay, am thanh running
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(7).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=4800;if(7==3)G.th=true;if(7==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(7==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(7==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(7==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(7==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(7==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(7==10){G.x=1
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(7).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=4800;if(7==3)G.th=true;if(7==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(7==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(7==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(7==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(7==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(7==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(7==10){G.x=13290;G.l=.12;G.stop=4;G.len=1;G.treo=1;G.trong=1;G.ngoi=1;G.vang=1;G.n=30}cam=G.x-VW*.4},1500))},300)" }
+XDLOG chuong 7 sail 46 hinh/giay, am thanh running
+XDLOG chuong 7 sail 58 hinh/giay, am thanh running
+XDLOG chuong 7 sail 56 hinh/giay, am thanh running
+XDLOG chuong 7 sail 60 hinh/giay, am thanh running
+XDLOG chuong 7 talk 46 hinh/giay, am thanh running
+XDLOG chuong 7 talk 57 hinh/giay, am thanh running
+XDLOG chuong 7 talk 59 hinh/giay, am thanh running
+XDLOG chuong 7 talk 57 hinh/giay, am thanh running
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(8).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=5200;if(8==3)G.th=true;if(8==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(8==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(8==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(8==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(8==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(8==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(8==10){G.x=1
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(8).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=5200;if(8==3)G.th=true;if(8==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(8==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(8==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(8==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(8==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(8==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(8==10){G.x=13290;G.l=.12;G.stop=4;G.len=1;G.treo=1;G.trong=1;G.ngoi=1;G.vang=1;G.n=30}cam=G.x-VW*.4},1500))},300)" }
+XDLOG chuong 8 sail 44 hinh/giay, am thanh running
+XDLOG chuong 8 sail 46 hinh/giay, am thanh running
+XDLOG chuong 8 sail 51 hinh/giay, am thanh running
+XDLOG chuong 8 talk 53 hinh/giay, am thanh running
+XDLOG chuong 8 talk 56 hinh/giay, am thanh running
+XDLOG chuong 8 talk 59 hinh/giay, am thanh running
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(9).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=5600;if(9==3)G.th=true;if(9==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(9==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(9==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(9==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(9==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(9==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(9==10){G.x=1
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(9).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=5600;if(9==3)G.th=true;if(9==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(9==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(9==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(9==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(9==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(9==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(9==10){G.x=13290;G.l=.12;G.stop=4;G.len=1;G.treo=1;G.trong=1;G.ngoi=1;G.vang=1;G.n=30}cam=G.x-VW*.4},1500))},300)" }
+XDLOG chuong 9 sail 51 hinh/giay, am thanh running
+XDLOG chuong 9 sail 55 hinh/giay, am thanh running
+XDLOG chuong 9 sail 60 hinh/giay, am thanh running
+XDLOG chuong 9 sail 58 hinh/giay, am thanh running
+XDLOG chuong 9 sail 52 hinh/giay, am thanh running
+XDLOG chuong 9 sail 59 hinh/giay, am thanh running
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(10).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=6000;if(10==3)G.th=true;if(10==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(10==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(10==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(10==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(10==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(10==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(10==
+XDLOG('chuong '+G.ch+' '+mode+' '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, am thanh '+(Snd.c?Snd.c.state:'-'));n=0;t=u},8000);start(10).then(()=>setTimeout(()=>{document.getElementById('talk').hidden=true;seq=null;mode='sail';hud(true);G.x=6000;if(10==3)G.th=true;if(10==4){G.bok=true;G.x=6400;G.stop=2;G.b1=60;G.b2=60}if(10==5){G.dudu=true;G.x=13300;G.l=.52;G.stop=4;G.fest=9;G.n=9}if(10==6){G.lai=true;G.x=13280;G.l=.42;G.stop=4;G.light6=true;G.sun=20;G.n=20}if(10==7){G.so=true;G.buom0=1;G.x=9080;G.l=.42;G.stop=2;G.n=15}if(10==8){G.minh=true;G.xe=1;G.canh=1;G.dao='bich';G.x=9900;G.l=.4;G.stop=3;G.n=20}if(10==9){G.sinh=true;G.x=8420;G.l=.42;G.stop=4;G.keng=3;G.n=20}if(10==10){G.x=13290;G.l=.12;G.stop=4;G.len=1;G.treo=1;G.trong=1;G.ngoi=1;G.vang=1;G.n=30}cam=G.x-VW*.4},1500))},300)" }
+XDLOG chuong 10 sail 48 hinh/giay, am thanh running
+XDLOG chuong 10 sail 58 hinh/giay, am thanh running
+XDLOG chuong 10 sail 57 hinh/giay, am thanh running
+XDLOG chuong 10 sail 60 hinh/giay, am thanh running
+XDLOG chuong 10 sail 60 hinh/giay, am thanh running
+XDLOG chuong 10 sail 60 hinh/giay, am thanh running
+XDLOG('phim mo dau '+FT.toFixed(1)+' giay, '+FP.length+' buu thiep');step=()=>{};filmStep=()=>{}}},100)},300)"
+XDLOG('phim mo dau '+FT.toFixed(1)+' giay, '+FP.length+' buu thiep');step=()=>{};filmStep=()=>{}}},100)},300)" }
+XDLOG phim mo dau 19.1 giay, 9 buu thiep
+iCloud: đã bật
+Đã có app trên App Store Connect
+Quyen iCloud: co
+TESTFLIGHT: da gui ban so 21
+Lan chay 21, 2026-12-25T06:32:58Z, cd437387b15174f09c980f92da8d459f6fff975d
