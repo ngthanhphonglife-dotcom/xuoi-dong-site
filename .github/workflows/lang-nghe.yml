@@ -70,6 +70,17 @@ jobs:
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0"><dict><key>method</key><string>app-store-connect</string><key>destination</key><string>upload</string><key>teamID</key><string>Q3F37WBCVU</string><key>signingStyle</key><string>automatic</string><key>uploadSymbols</key><true/></dict></plist>
           P
+          # Ký tạm kèm quyền iCloud để bước xuất bản giữ lại quyền này
+          AP="$RUNNER_TEMP/App.xcarchive/Products/Applications/LangNghe.app"
+          cat > "$RUNNER_TEMP/quyen.plist" <<P
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict><key>application-identifier</key><string>$TEAM_ID.vn.langnghe.game</string><key>com.apple.developer.team-identifier</key><string>$TEAM_ID</string><key>com.apple.developer.ubiquity-kvstore-identifier</key><string>$TEAM_ID.vn.langnghe.game</string></dict></plist>
+          P
+          codesign -f -s - --entitlements "$RUNNER_TEMP/quyen.plist" "$AP"
+          sed 's/<string>upload/<string>export/' "$RUNNER_TEMP/ex.plist" > "$RUNNER_TEMP/ex2.plist"
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" -exportPath "$RUNNER_TEMP/ra" -exportOptionsPlist "$RUNNER_TEMP/ex2.plist" -allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/keys/k.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" > /tmp/ra.txt 2>&1 || grep -iE "error" /tmp/ra.txt | head -12 >> $LOG/ket-qua.txt
+          mkdir -p /tmp/ipa && unzip -q "$RUNNER_TEMP"/ra/*.ipa -d /tmp/ipa && codesign -d --entitlements - --xml /tmp/ipa/Payload/LangNghe.app 2>/dev/null | grep -q ubiquity-kvstore && echo "Quyen iCloud: co" >> $LOG/ket-qua.txt || { echo "Quyen iCloud: THIEU, dung lai" >> $LOG/ket-qua.txt; exit 1; }
           if xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" -exportOptionsPlist "$RUNNER_TEMP/ex.plist" -allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/keys/k.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" > /tmp/up.txt 2>&1; then echo "TESTFLIGHT: da gui ban so ${{ github.run_number }}" >> $LOG/ket-qua.txt; else echo "TESTFLIGHT: HONG" >> $LOG/ket-qua.txt; grep -iE "error" /tmp/up.txt | head -20 >> $LOG/ket-qua.txt; exit 1; fi
       - name: Ghi tóm tắt
         if: always()

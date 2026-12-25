@@ -58,6 +58,14 @@ final class GameController: UIViewController, WKNavigationDelegate, WKUIDelegate
         c.preferences.isTextInteractionEnabled = false
         let u = c.userContentController
         if UIDevice.current.userInterfaceIdiom == .phone { u.add(self, name: "rung") }
+        // Tiến trình chơi đã giữ trong iCloud riêng của người chơi. Không có iCloud thì game vẫn lưu trên máy như thường
+        u.add(self, name: "luu")
+        cloud.synchronize()
+        u.addUserScript(WKUserScript(source: "window.LNMAY=\(js(saved()))", injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        NotificationCenter.default.addObserver(forName: NSUbiquitousKeyValueStore.didChangeExternallyNotification, object: cloud, queue: .main) { [weak self] _ in
+            guard let self = self else { return }
+            self.web.evaluateJavaScript("window.lnMay&&lnMay(\(self.js(self.saved())))")
+        }
         let lang = String((Locale.preferredLanguages.first ?? "en").prefix(2)).filter { $0.isLetter }
         u.addUserScript(WKUserScript(source: "window.LNLANG='\(lang)'", injectionTime: .atDocumentStart, forMainFrameOnly: false))
         #if DEBUG
@@ -88,9 +96,31 @@ final class GameController: UIViewController, WKNavigationDelegate, WKUIDelegate
         if let u = a.request.url, a.navigationType == .linkActivated, u.scheme == "https" || u.scheme == "http" { UIApplication.shared.open(u) }
         return nil
     }
+    private let cloud = NSUbiquitousKeyValueStore.default
+    private func saved() -> [String: String] {
+        cloud.dictionaryRepresentation.reduce(into: [:]) { o, e in if e.key.hasPrefix("ln_") || e.key == "langnghe1", let v = e.value as? String { o[e.key] = v } }
+    }
+    /// Danh sách nghề đã xong chỉ được gộp thêm, không máy nào xoá bớt của máy khác
+    private func union(_ old: String?, _ new: String) -> String {
+        func read(_ s: String?) -> (Double, [String]) {
+            guard let d = s?.data(using: .utf8), let o = try? JSONSerialization.jsonObject(with: d) as? [String: Any],
+                  let v = (o["v"] as? String)?.data(using: .utf8), let l = try? JSONSerialization.jsonObject(with: v) as? [String] else { return (0, []) }
+            return ((o["t"] as? NSNumber)?.doubleValue ?? 0, l)
+        }
+        let a = read(old), b = read(new), all = a.1 + b.1.filter { !a.1.contains($0) }
+        return js(["t": max(a.0, b.0), "v": js(all)] as [String: Any])
+    }
+    private func js(_ v: Any) -> String {
+        guard let d = try? JSONSerialization.data(withJSONObject: v, options: .fragmentsAllowed), let s = String(data: d, encoding: .utf8) else { return "null" }
+        return s
+    }
     // ---- Rung nhẹ: gõ đục, dập chiếu, đánh chiêng
     private let soft = UIImpactFeedbackGenerator(style: .soft), light = UIImpactFeedbackGenerator(style: .light), medium = UIImpactFeedbackGenerator(style: .medium)
     func userContentController(_ u: WKUserContentController, didReceive m: WKScriptMessage) {
+        if m.name == "luu" {
+            for (k, v) in (m.body as? [String: String]) ?? [:] where k.hasPrefix("ln_") || k == "langnghe1" { if v.utf8.count < 60_000 { cloud.set(k == "ln_done" ? union(cloud.string(forKey: k), v) : v, forKey: k) } }
+            return
+        }
         guard m.name == "rung" else { NSLog("LNLOG %@", String(describing: m.body)); return }
         switch m.body as? String {
         case "l": light.impactOccurred(intensity: 0.6)
