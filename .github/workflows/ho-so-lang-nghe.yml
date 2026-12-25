@@ -1,0 +1,20 @@
+name: Hồ sơ Làng Nghề
+# Điền chữ, ảnh, giá và nơi bán vào App Store Connect. Không bao giờ gửi duyệt.
+on:
+  push:
+    branches: [ho-so-lang-nghe]
+permissions: { contents: write }
+concurrency: { group: ho-so-lang-nghe, cancel-in-progress: false }
+jobs:
+  dien:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - name: Chạy
+        env: { GAME_KEY: "${{ secrets.GAME_KEY }}", ASC_KEY_ID: "${{ secrets.APPSTORE_KEY_ID }}", ASC_ISSUER_ID: "${{ secrets.APPSTORE_ISSUER_ID }}", ASC_P8: "${{ secrets.APPSTORE_API_KEY_P8 }}" }
+        run: |
+          printf '%s\n' "$GAME_KEY" | tr -d '\r' > /tmp/mo.pem; openssl smime -decrypt -binary -inform DER -in ho-so.p7m -inkey /tmp/mo.pem -out /tmp/h.tgz; rm -f /tmp/mo.pem
+          mkdir /tmp/hs; tar xzf /tmp/h.tgz -C /tmp/hs; mkdir /tmp/ra; node /tmp/hs/hoso.mjs "$(cat /tmp/hs/che-do.txt)" /tmp/hs > /tmp/ra/ket-qua.txt 2>&1 || echo "DUNG GIUA CHUNG" >> /tmp/ra/ket-qua.txt
+          sed -i "s/$ASC_KEY_ID/***/g; s/$ASC_ISSUER_ID/***/g" /tmp/ra/ket-qua.txt; date -u +%FT%TZ >> /tmp/ra/ket-qua.txt; echo "${{ github.sha }}" >> /tmp/ra/ket-qua.txt
+          cd /tmp/ra; git init -q -b ho-so-lang-nghe-log; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Kết quả"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ho-so-lang-nghe-log
