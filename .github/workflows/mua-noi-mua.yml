@@ -1,0 +1,113 @@
+name: Mùa Nối Mùa TestFlight
+# Đẩy lên nhánh "ios-mua-noi-mua": biên dịch, chạy thử trên iPhone giả lập, rồi gửi TestFlight nếu đã đủ khoá và app.
+# Không bao giờ gửi duyệt App Store. Tóm tắt kết quả ghi vào nhánh "ios-mua-noi-mua-log".
+on:
+  push:
+    branches: [ios-mua-noi-mua]
+concurrency: { group: ios-mua-noi-mua, cancel-in-progress: true }
+permissions: { contents: write }
+env: { LOG: /tmp/log, TEAM_ID: Q3F37WBCVU }
+jobs:
+  build:
+    if: ${{ !contains(github.event.head_commit.message, '[nhom]') }}
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Chuẩn bị
+        id: prep
+        env: { GAME_KEY: "${{ secrets.GAME_KEY }}", K1: "${{ secrets.APPSTORE_KEY_ID }}", K2: "${{ secrets.APPSTORE_ISSUER_ID }}", K3: "${{ secrets.APPSTORE_API_KEY_P8 }}" }
+        run: |
+          mkdir -p $LOG; X=$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -1); sudo xcode-select -s "$X"; xcodebuild -version > $LOG/ket-qua.txt
+          brew install xcodegen > /dev/null 2>&1
+          has(){ [ -n "$2" ] && echo "$1: co" >> $LOG/ket-qua.txt || echo "$1: THIEU" >> $LOG/ket-qua.txt; }
+          has GAME_KEY "$GAME_KEY"; has APPSTORE_KEY_ID "$K1"; has APPSTORE_ISSUER_ID "$K2"; has APPSTORE_API_KEY_P8 "$K3"
+          [ -n "$K1" ] && [ -n "$K2" ] && [ -n "$K3" ] && echo "asc=yes" >> $GITHUB_OUTPUT
+          if [ -n "$GAME_KEY" ] && [ -f game.p7m ]; then
+            printf '%s\n' "$GAME_KEY" | tr -d '\r' > /tmp/mo.pem
+            if openssl smime -decrypt -binary -inform DER -in game.p7m -inkey /tmp/mo.pem -out /tmp/game.tgz 2>/tmp/giai.txt; then mkdir web && tar xzf /tmp/game.tgz -C web && echo "game=yes" >> $GITHUB_OUTPUT && echo "Mo goi game: duoc" >> $LOG/ket-qua.txt; else echo "Mo goi game: SAI KHOA" >> $LOG/ket-qua.txt; fi
+            rm -f /tmp/mo.pem
+          fi
+          [ -d web ] || { cp -r probe web; echo "Dung trang thu" >> $LOG/ket-qua.txt; }
+          xcodegen generate
+      - name: Đăng ký mã app sớm
+        if: ${{ steps.prep.outputs.asc == 'yes' }}
+        env: { ASC_KEY_ID: "${{ secrets.APPSTORE_KEY_ID }}", ASC_ISSUER_ID: "${{ secrets.APPSTORE_ISSUER_ID }}", ASC_P8: "${{ secrets.APPSTORE_API_KEY_P8 }}" }
+        run: |
+          node tools/asc.mjs > /tmp/som.txt 2>&1 || true; grep -m4 "ID\|APP\|app\|Error" /tmp/som.txt | sed 's/^/som: /' >> $LOG/ket-qua.txt || true
+      - name: Chạy thử trên iPhone giả lập
+        id: sim
+        if: ${{ !contains(github.event.head_commit.message, '[nhanh]') }}
+        run: |
+          xcodebuild -project MuaNoiMua.xcodeproj -scheme MuaNoiMua -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/dd CODE_SIGNING_ALLOWED=NO build > /tmp/sim.txt 2>&1 || { echo "Bien dich: HONG" >> $LOG/ket-qua.txt; grep -E "error:" /tmp/sim.txt | sort -u | head -30 >> $LOG/ket-qua.txt; tail -5 /tmp/sim.txt >> $LOG/ket-qua.txt; exit 1; }
+          echo "Bien dich: duoc" >> $LOG/ket-qua.txt; grep "warning:" /tmp/sim.txt | sort -u | head -8 >> $LOG/ket-qua.txt || true
+          APP=$(find /tmp/dd/Build/Products -maxdepth 3 -name 'MuaNoiMua.app' | head -1); du -sh "$APP" | cut -f1 >> $LOG/ket-qua.txt
+          D=$(xcrun simctl list devices available -j | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['devices'];c=[]
+          for k in d:
+              if 'iOS-' in k:
+                  v=[int(p) for p in k.split('iOS-')[1].split('-')]
+                  c+=[(v,'Pro' in x['name'],x['udid'],x['name']) for x in d[k] if x['name'].startswith('iPhone')]
+          c.sort();print(c[-1][2]);print(c[-1][3],c[-1][0],file=sys.stderr)" 2>> $LOG/ket-qua.txt)
+          xcrun simctl boot $D; xcrun simctl bootstatus $D -b > /dev/null; xcrun simctl install $D "$APP"
+          xcrun simctl spawn $D log stream --predicate 'eventMessage contains "MNLOG"' --style compact > /tmp/mn.txt 2>&1 & L=$!
+          chay(){ n=$1; g=$2; shift 2; xcrun simctl terminate $D vn.muanoimua.game > /dev/null 2>&1 || true; xcrun simctl launch $D vn.muanoimua.game "$@" > /dev/null; sleep $g; xcrun simctl io $D screenshot --type=jpeg $LOG/$n.jpg > /dev/null 2>&1; }
+          bn(){ ps -axo rss,comm | grep -i WebContent | sort -rn | head -1 | awk '{printf "%d MB", $1/1024}'; }
+          chay 0-phim-mo-dau 12; chay 0-phim-an-giang 26; chay 0-mo-lai 9 -mnjs "localStorage.setItem('mnm-phim','1');setTimeout(()=>phimMo&&tatPhim(),4000);setTimeout(()=>MNLOG('mo lai: am thanh '+(Snd.c?Snd.c.state:'-')+', chu '+lang+', tranh '+Object.keys(I).length),6000)"
+          echo "bo nho o man hinh dau: $(bn)" >> $LOG/ket-qua.txt
+          if [ "${{ steps.prep.outputs.game }}" = yes ]; then
+            for c in tl:2 mcc:3 sd:8 tn:3 hue:2 dl:2 nt:6 hg:5 lg:3 ag:5; do v=${c%:*}; b=${c#*:}
+              chay vung-$v 24 -mnjs "const w=setInterval(()=>{if(phimMo)return tatPhim();if(\$('title').hidden)return;clearInterval(w);sound();play('$v',$b);let n=0,s=0,t0=0;const k=()=>{n++;if(s<2)requestAnimationFrame(k)};setTimeout(()=>{t0=performance.now();k()},9000);setTimeout(()=>{s=2;MNLOG('$v buoc '+phase+' '+(n*1000/(performance.now()-t0)).toFixed(0)+' hinh/giay, am thanh '+Snd.c.state+', tranh '+Object.keys(I).length)},16000)},300)"
+              echo "bo nho $v: $(bn)" >> $LOG/ket-qua.txt
+            done
+            chay x-qua-du-muoi-vung 62 -mnjs "const w=setInterval(()=>{if(phimMo)return tatPhim();if(\$('title').hidden)return;clearInterval(w);const L=['tl','mcc','sd','tn','hue','dl','nt','hg','lg','ag'];let i=0;const f=()=>{if(i<10){play(L[i++],1);setTimeout(f,5000)}else{dau();MNLOG('di het muoi vung, tranh con '+Object.keys(I).length)}};f()},300)"
+            echo "bo nho sau khi di het muoi vung: $(bn)" >> $LOG/ket-qua.txt
+          fi
+          kill $L || true; grep MNLOG /tmp/mn.txt | grep -v 'setInterval\|setTimeout' | sed 's/.*MNLOG/MNLOG/' | tail -60 >> $LOG/ket-qua.txt || true
+      - name: Hỏi App Store Connect
+        id: asc
+        if: ${{ steps.prep.outputs.asc == 'yes' }}
+        env: { ASC_KEY_ID: "${{ secrets.APPSTORE_KEY_ID }}", ASC_ISSUER_ID: "${{ secrets.APPSTORE_ISSUER_ID }}", ASC_P8: "${{ secrets.APPSTORE_API_KEY_P8 }}" }
+        run: |
+          set -o pipefail; node tools/asc.mjs > /tmp/asc.txt 2>&1 && cat /tmp/asc.txt >> $LOG/ket-qua.txt || { grep -m3 "Error" /tmp/asc.txt >> $LOG/ket-qua.txt; echo "App Store Connect: HONG" >> $LOG/ket-qua.txt; exit 1; }
+      - name: Ký và gửi TestFlight
+        if: ${{ steps.asc.outputs.app == 'yes' && steps.prep.outputs.game == 'yes' }}
+        env: { ASC_KEY_ID: "${{ secrets.APPSTORE_KEY_ID }}", ASC_ISSUER_ID: "${{ secrets.APPSTORE_ISSUER_ID }}", ASC_P8: "${{ secrets.APPSTORE_API_KEY_P8 }}" }
+        run: |
+          mkdir -p "$RUNNER_TEMP/keys"; printf '%s\n' "$ASC_P8" > "$RUNNER_TEMP/keys/k.p8"
+          xcodebuild -project MuaNoiMua.xcodeproj -scheme MuaNoiMua -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" DEVELOPMENT_TEAM="$TEAM_ID" CURRENT_PROJECT_VERSION=${{ github.run_number }} archive > /tmp/ar.txt 2>&1 || { echo "Dong goi: HONG" >> $LOG/ket-qua.txt; grep "error" /tmp/ar.txt | head -20 >> $LOG/ket-qua.txt; exit 1; }
+          cat > "$RUNNER_TEMP/ex.plist" <<'P'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict><key>method</key><string>app-store-connect</string><key>destination</key><string>upload</string><key>teamID</key><string>Q3F37WBCVU</string><key>signingStyle</key><string>automatic</string><key>uploadSymbols</key><true/></dict></plist>
+          P
+          # Ký tạm với mã ứng dụng để bước xuất bản nhận đúng app, không xin quyền gì thêm
+          AP="$RUNNER_TEMP/App.xcarchive/Products/Applications/MuaNoiMua.app"
+          cat > "$RUNNER_TEMP/quyen.plist" <<P
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict><key>application-identifier</key><string>$TEAM_ID.vn.muanoimua.game</string><key>com.apple.developer.team-identifier</key><string>$TEAM_ID</string></dict></plist>
+          P
+          codesign -f -s - --entitlements "$RUNNER_TEMP/quyen.plist" "$AP"
+          if xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" -exportOptionsPlist "$RUNNER_TEMP/ex.plist" -allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/keys/k.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" > /tmp/up.txt 2>&1; then echo "TESTFLIGHT: da gui ban so ${{ github.run_number }}" >> $LOG/ket-qua.txt; else echo "TESTFLIGHT: HONG" >> $LOG/ket-qua.txt; grep -iE "error" /tmp/up.txt | head -20 >> $LOG/ket-qua.txt; exit 1; fi
+      - name: Ghi tóm tắt
+        if: always()
+        env: { K1: "${{ secrets.APPSTORE_KEY_ID }}", K2: "${{ secrets.APPSTORE_ISSUER_ID }}" }
+        run: |
+          cd $LOG; for v in "$K1" "$K2"; do if [ -n "$v" ]; then sed -i '' "s/$v/***/g" ket-qua.txt; fi; done
+          echo "Lan chay ${{ github.run_number }}, $(date -u +%FT%TZ), ${{ github.sha }}" >> ket-qua.txt
+          git init -q -b ios-mua-noi-mua-log; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Lần chạy ${{ github.run_number }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ios-mua-noi-mua-log
+  # Ghi chú có [nhom]: chỉ lo nhóm người thử nội bộ và xem Apple xử lý bản tới đâu, không dựng lại app
+  nhom:
+    if: ${{ contains(github.event.head_commit.message, '[nhom]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - env: { ASC_KEY_ID: "${{ secrets.APPSTORE_KEY_ID }}", ASC_ISSUER_ID: "${{ secrets.APPSTORE_ISSUER_ID }}", ASC_P8: "${{ secrets.APPSTORE_API_KEY_P8 }}" }
+        run: |
+          mkdir -p /tmp/log; node tools/nhom.mjs > /tmp/nhom.txt 2>&1 || true; grep -v "^    at\|^node:\|^$" /tmp/nhom.txt | sed -E "s/$ASC_KEY_ID|$ASC_ISSUER_ID/***/g; s/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/***/g" > /tmp/log/ket-qua.txt
+          cd /tmp/log; echo "Nhom ${{ github.sha }}" >> ket-qua.txt; git init -q -b ios-mua-noi-mua-log; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Nhóm thử"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ios-mua-noi-mua-log

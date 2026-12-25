@@ -1,0 +1,26 @@
+name: Canh máy Mac (Mùa Nối Mùa)
+# GitHub hay hết máy Mac giờ cao điểm và huỷ lượt chạy trước khi bắt đầu. Việc này chỉ xếp hàng lại đúng lượt đó, tối đa 8 lần.
+on:
+  push:
+    branches: [ios-mua-noi-mua]
+permissions: { actions: write }
+concurrency: { group: canh-mac-mua-noi-mua, cancel-in-progress: true }
+jobs:
+  canh:
+    if: ${{ !contains(github.event.head_commit.message, '[nhom]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    env: { GH_TOKEN: "${{ github.token }}", R: "${{ github.repository }}", SHA: "${{ github.sha }}" }
+    steps:
+      - run: |
+          sleep 30; ID=$(gh api "repos/$R/actions/workflows/mua-noi-mua.yml/runs?head_sha=$SHA" --jq '.workflow_runs[0].id'); echo "luot $ID"; n=0
+          while true; do
+            S=$(gh api "repos/$R/actions/runs/$ID" --jq '.status+" "+(.conclusion//"")'); echo "$(date -u +%T) $S"
+            case "$S" in
+              "completed success") exit 0;;
+              completed*) M=$(gh api "repos/$R/actions/runs/$ID/jobs" --jq '[.jobs[]|select(.name=="build")|.runner_name//""]|join("")')
+                if [ -n "$M" ]; then echo "Đã chạy trên máy $M mà hỏng, không chạy lại"; exit 1; fi
+                n=$((n+1)); [ $n -gt 8 ] && exit 1; echo "Xếp hàng lại lần $n"; gh api -X POST "repos/$R/actions/runs/$ID/rerun" || true; sleep 60;;
+            esac
+            sleep 45
+          done
