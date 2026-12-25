@@ -24,7 +24,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
 /// Đọc các file của game nằm sẵn trong app. Không có gì được tải từ mạng.
 final class GameFiles: NSObject, WKURLSchemeHandler {
-    static let types = ["html": "text/html; charset=utf-8", "js": "text/javascript; charset=utf-8", "css": "text/css; charset=utf-8", "woff2": "font/woff2"]
+    static let types = ["html": "text/html; charset=utf-8", "js": "text/javascript; charset=utf-8", "css": "text/css; charset=utf-8", "woff2": "font/woff2", "webp": "image/webp"]
     func webView(_ v: WKWebView, start task: WKURLSchemeTask) {
         guard let url = task.request.url, let root = Bundle.main.resourceURL?.appendingPathComponent("web") else { return }
         let path = url.path.split(separator: "/").filter { $0 != ".." }.joined(separator: "/")
