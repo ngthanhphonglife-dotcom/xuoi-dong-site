@@ -1,0 +1,42 @@
+APP DOC LAI {"name":"Craft Villages: Vietnam","primaryLocale":"en-US","contentRightsDeclaration":"DOES_NOT_USE_THIRD_PARTY_CONTENT"}
+INFO WAITING_FOR_REVIEW | tuoi: FOUR_PLUS
+   primaryCategory GAMES
+   primarySubcategoryOne GAMES_SIMULATION
+   primarySubcategoryTwo GAMES_CASUAL
+   secondaryCategory undefined
+   fr-FR | Villages d’artisans : Vietnam | Onze métiers, faits main | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-quyen-rieng-tu.html
+   ja | ものづくりの村：ベトナム | 手を動かして旅する十一の工芸 | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-quyen-rieng-tu.html
+   de-DE | Dörfer der Handwerker: Vietnam | Elf Handwerke, mit der Hand | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-quyen-rieng-tu.html
+   vi | Làng Nghề Việt Nam | Tự tay làm mười một nghề | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-quyen-rieng-tu.html
+   en-US | Craft Villages: Vietnam | Eleven crafts, made by hand | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-quyen-rieng-tu.html
+   ko | 공예 마을: 베트남 | 손으로 따라가는 열한 가지 공예 | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-quyen-rieng-tu.html
+   do tuoi: {"advertising":false,"alcoholTobaccoOrDrugUseOrReferences":"NONE","contests":"NONE","datingAndRelationships":false,"gambling":false,"gamblingSimulated":"NONE","gunsOrOtherWeapons":"NONE","healthOrWellnessTopics":false,"kidsAgeBand":null,"lootBox":false,"medicalOrTreatmentInformation":"NONE","messagingAndChat":false,"parentalControls":false,"profanityOrCrudeHumor":"NONE","ageAssurance":false,"sexualContentGraphicAndNudity":"NONE","sexualContentOrNudity":"NONE","sharedLocation":false,"socialMedia":false,"socialMediaAgeRestricted":false,"horrorOrFearThemes":"NONE","matureOrSuggestiveThemes":"NONE","unrestrictedWebAccess":false,"userGeneratedContent":false,"violenceCartoonOrFantasy":"NONE","violenceRealisticProlongedGraphicOrSadistic":"NONE","violenceRealistic":"NONE","ageRatingOverride":"NONE","ageRatingOverrideV2":"NONE","koreaAgeRatingOverride":"NONE","gracRatingClassificationNumber":null,"developerAgeRatingInfoUrl":null}
+BAN 1.0 IOS WAITING_FOR_REVIEW | 2026 Nguyen Thanh Phong | MANUAL
+   ban dung: 10
+   ko | mo ta 790 | tu khoa 힐링,오프라인,공예,도자기,직조,비단,옻칠,판화,징,전통,손그림,여행,아시아,문화,휴식,잔잔한 | gioi thieu 88 | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-ho-tro.html | null
+     anh APP_IPAD_PRO_3GEN_129 lang-nghe-ko-1.jpg:COMPLETE lang-nghe-ko-2.jpg:COMPLETE lang-nghe-ko-3.jpg:COMPLETE lang-nghe-ko-4.jpg:COMPLETE lang-nghe-ko-5.jpg:COMPLETE lang-nghe-ko-6.jpg:COMPLETE lang-nghe-ko-7.jpg:COMPLETE lang-nghe-ko-8.jpg:COMPLETE
+     anh APP_IPHONE_67 lang-nghe-ko-1.jpg:COMPLETE lang-nghe-ko-2.jpg:COMPLETE lang-nghe-ko-3.jpg:COMPLETE lang-nghe-ko-4.jpg:COMPLETE lang-nghe-ko-5.jpg:COMPLETE lang-nghe-ko-6.jpg:COMPLETE lang-nghe-ko-7.jpg:COMPLETE lang-nghe-ko-8.jpg:COMPLETE
+   vi | mo ta 1433 | tu khoa thư giãn,chill,offline,dệt lanh,lụa,gốm,tranh đông hồ,sơn mài,nón lá,cồng chiêng,thủ công,du lịch | gioi thieu 143 | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-ho-tro.html | null
+     anh APP_IPAD_PRO_3GEN_129 lang-nghe-vi-1.jpg:COMPLETE lang-nghe-vi-2.jpg:COMPLETE lang-nghe-vi-3.jpg:COMPLETE lang-nghe-vi-4.jpg:COMPLETE lang-nghe-vi-5.jpg:COMPLETE lang-nghe-vi-6.jpg:COMPLETE lang-nghe-vi-7.jpg:COMPLETE lang-nghe-vi-8.jpg:COMPLETE
+     anh APP_IPHONE_67 lang-nghe-vi-1.jpg:COMPLETE lang-nghe-vi-2.jpg:COMPLETE lang-nghe-vi-3.jpg:COMPLETE lang-nghe-vi-4.jpg:COMPLETE lang-nghe-vi-5.jpg:COMPLETE lang-nghe-vi-6.jpg:COMPLETE lang-nghe-vi-7.jpg:COMPLETE lang-nghe-vi-8.jpg:COMPLETE
+   fr-FR | mo ta 1693 | tu khoa détente,calme,hors ligne,tissage,poterie,soie,laque,estampe,gong,artisanat,asie,culture,zen | gioi thieu 159 | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-ho-tro.html | null
+     anh APP_IPAD_PRO_3GEN_129 lang-nghe-fr-1.jpg:COMPLETE lang-nghe-fr-2.jpg:COMPLETE lang-nghe-fr-3.jpg:COMPLETE lang-nghe-fr-4.jpg:COMPLETE lang-nghe-fr-5.jpg:COMPLETE lang-nghe-fr-6.jpg:COMPLETE lang-nghe-fr-7.jpg:COMPLETE lang-nghe-fr-8.jpg:COMPLETE
+     anh APP_IPHONE_67 lang-nghe-fr-1.jpg:COMPLETE lang-nghe-fr-2.jpg:COMPLETE lang-nghe-fr-3.jpg:COMPLETE lang-nghe-fr-4.jpg:COMPLETE lang-nghe-fr-5.jpg:COMPLETE lang-nghe-fr-6.jpg:COMPLETE lang-nghe-fr-7.jpg:COMPLETE lang-nghe-fr-8.jpg:COMPLETE
+   en-US | mo ta 1595 | tu khoa relaxing,cozy,offline,weaving,pottery,silk,lacquer,printmaking,gong,chill,asia,culture,making,craft | gioi thieu 156 | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-ho-tro.html | null
+     anh APP_IPHONE_67 lang-nghe-en-1.jpg:COMPLETE lang-nghe-en-2.jpg:COMPLETE lang-nghe-en-3.jpg:COMPLETE lang-nghe-en-4.jpg:COMPLETE lang-nghe-en-5.jpg:COMPLETE lang-nghe-en-6.jpg:COMPLETE lang-nghe-en-7.jpg:COMPLETE lang-nghe-en-8.jpg:COMPLETE
+     anh APP_IPAD_PRO_3GEN_129 lang-nghe-en-1.jpg:COMPLETE lang-nghe-en-2.jpg:COMPLETE lang-nghe-en-3.jpg:COMPLETE lang-nghe-en-4.jpg:COMPLETE lang-nghe-en-5.jpg:COMPLETE lang-nghe-en-6.jpg:COMPLETE lang-nghe-en-7.jpg:COMPLETE lang-nghe-en-8.jpg:COMPLETE
+   ja | mo ta 669 | tu khoa 癒し,のんびり,オフライン,工芸,陶芸,織物,絹,漆,版画,ゴング,伝統,手仕事,旅,アジア,文化,リラックス | gioi thieu 71 | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-ho-tro.html | null
+     anh APP_IPAD_PRO_3GEN_129 lang-nghe-ja-1.jpg:COMPLETE lang-nghe-ja-2.jpg:COMPLETE lang-nghe-ja-3.jpg:COMPLETE lang-nghe-ja-4.jpg:COMPLETE lang-nghe-ja-5.jpg:COMPLETE lang-nghe-ja-6.jpg:COMPLETE lang-nghe-ja-7.jpg:COMPLETE lang-nghe-ja-8.jpg:COMPLETE
+     anh APP_IPHONE_67 lang-nghe-ja-1.jpg:COMPLETE lang-nghe-ja-2.jpg:COMPLETE lang-nghe-ja-3.jpg:COMPLETE lang-nghe-ja-4.jpg:COMPLETE lang-nghe-ja-5.jpg:COMPLETE lang-nghe-ja-6.jpg:COMPLETE lang-nghe-ja-7.jpg:COMPLETE lang-nghe-ja-8.jpg:COMPLETE
+   de-DE | mo ta 1706 | tu khoa entspannung,ruhig,offline,weben,töpfern,seide,lack,druck,gong,handwerk,asien,kultur,gemütlich | gioi thieu 156 | https://ngthanhphonglife-dotcom.github.io/lang-nghe-site/en/app-ho-tro.html | null
+     anh APP_IPHONE_67 lang-nghe-de-1.jpg:COMPLETE lang-nghe-de-2.jpg:COMPLETE lang-nghe-de-3.jpg:COMPLETE lang-nghe-de-4.jpg:COMPLETE lang-nghe-de-5.jpg:COMPLETE lang-nghe-de-6.jpg:COMPLETE lang-nghe-de-7.jpg:COMPLETE lang-nghe-de-8.jpg:COMPLETE
+     anh APP_IPAD_PRO_3GEN_129 lang-nghe-de-1.jpg:COMPLETE lang-nghe-de-2.jpg:COMPLETE lang-nghe-de-3.jpg:COMPLETE lang-nghe-de-4.jpg:COMPLETE lang-nghe-de-5.jpg:COMPLETE lang-nghe-de-6.jpg:COMPLETE lang-nghe-de-7.jpg:COMPLETE lang-nghe-de-8.jpg:COMPLETE
+   lien he duyet: ten true/true dt true mail true dang nhap false ghi chu 721
+BAN DUNG 10:VALID:false 9:VALID:false 8:VALID:false 7:VALID:false 6:VALID:false
+PHIEN BAN 1.0
+GIA [["territories","USA",{"currency":"USD"}],["appPrices","",{"manual":true,"startDate":null,"endDate":null}]]
+GIA TAY [{"customerPrice":"1.99","proceeds":"1.69"},{"currency":"USD"}]
+NOI BAN {"availableInNewTerritories":true}
+   ban: 173 | khong ban: VNM CHN
+2026-12-25T08:38:56Z
+3c8318b2ce37a9eb95e4c9c3744fcfe93f3b58fe
