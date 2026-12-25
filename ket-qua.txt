@@ -1,0 +1,43 @@
+Xcode 26.6
+Build version 17F113
+GAME_KEY: co
+APPSTORE_KEY_ID: co
+APPSTORE_ISSUER_ID: co
+APPSTORE_API_KEY_P8: co
+Mo goi game: duoc
+Bien dich: duoc
+2026-12-25 08:10:08.047 appintentsmetadataprocessor[2430:10477] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+4.3M
+iPhone 17 Pro [26, 5]
+LNLOG""
+LNLOG lung-tam 58 roi 58 hinh/giay, tai tho 62, am thanh running, chu en, luu 5
+LNLOG KHAU lung-tam 60 41 60 57 60 59
+LNLOG dong-ho 60 roi 59 hinh/giay, tai tho 62, am thanh running, chu en, luu 5
+LNLOG KHAU dong-ho
+LNLOG van-phuc 59 roi 60 hinh/giay, tai tho 62, am thanh running, chu en, luu 6
+LNLOG KHAU van-phuc 60 60
+LNLOG non-hue 60 roi 60 hinh/giay, tai tho 62, am thanh running, chu en, luu 7
+LNLOG KHAU non-hue 60 60
+LNLOG non-nuoc 60 roi 60 hinh/giay, tai tho 62, am thanh running, chu en, luu 8
+LNLOG KHAU non-nuoc
+LNLOG thanh-ha 55 roi 55 hinh/giay, tai tho 62, am thanh running, chu en, luu 9
+LNLOG KHAU thanh-ha 58 60
+LNLOG chinh-chieng 52 roi 58 hinh/giay, tai tho 62, am thanh running, chu en, luu 10
+LNLOG KHAU chinh-chieng 60
+LNLOG bau-truc 60 roi 58 hinh/giay, tai tho 62, am thanh running, chu en, luu 10
+LNLOG KHAU bau-truc
+LNLOG tuong-binh-hiep 60 roi 46 hinh/giay, tai tho 62, am thanh running, chu en, luu 11
+LNLOG KHAU tuong-binh-hiep 61 60
+LNLOG dinh-yen 61 roi 59 hinh/giay, tai tho 62, am thanh running, chu en, luu 12
+LNLOG KHAU dinh-yen 60 23 44 60
+LNLOG thot-not 60 roi 59 hinh/giay, tai tho 62, am thanh running, chu en, luu 12
+LNLOG KHAU thot-not 60 57
+iCloud: đã bật
+Đã có app trên App Store Connect
+Bản số 9: VALID
+Bản số 8: VALID
+Bản số 7: VALID
+Nhóm thử: Nội bộ (nội bộ)
+Quyen iCloud: co
+TESTFLIGHT: da gui ban so 10
+Lan chay 10, 2026-12-25T08:28:51Z, 1db36e82f86c5f17fa3d6d52709555db5a783006
