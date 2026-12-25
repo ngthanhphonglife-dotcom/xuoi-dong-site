@@ -1,0 +1,18 @@
+Xcode 26.6
+Build version 17F113
+GAME_KEY: co
+APPSTORE_KEY_ID: co
+APPSTORE_ISSUER_ID: co
+APPSTORE_API_KEY_P8: co
+Mo goi game: duoc
+som: Đã có app trên App Store Connect
+som: Bản số 9: VALID
+som: Bản số 8: VALID
+som: Bản số 7: VALID
+Đã có app trên App Store Connect
+Bản số 9: VALID
+Bản số 8: VALID
+Bản số 7: VALID
+Nhóm thử: Nội bộ (nội bộ)
+TESTFLIGHT: da gui ban so 10
+Lan chay 10, 2026-12-25T08:14:29Z, c37f4b0a2b0ffc0218c89ed83550a945067dc26f
