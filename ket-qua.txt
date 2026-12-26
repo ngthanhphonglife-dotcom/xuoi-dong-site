@@ -1,0 +1,49 @@
+MA APP 6851197636
+APP DOC LAI {"name":"Xuôi Dòng: Vietnam by Boat","primaryLocale":"en-US","contentRightsDeclaration":"DOES_NOT_USE_THIRD_PARTY_CONTENT"}
+INFO READY_FOR_DISTRIBUTION | tuoi: FOUR_PLUS
+   primaryCategory GAMES
+   primarySubcategoryOne GAMES_ADVENTURE
+   primarySubcategoryTwo GAMES_CASUAL
+   secondaryCategory undefined
+   de-DE | Xuôi Dòng: Vietnam im Boot | Eine ruhige gemalte Flussreise | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-quyen-rieng-tu.html
+   fr-FR | Xuôi Dòng : Vietnam en barque | Un lent voyage en peinture | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-quyen-rieng-tu.html
+   vi | Xuôi Dòng: Chèo Ghe Việt Nam | Chuyến đi chậm, vẽ như tranh | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-quyen-rieng-tu.html
+   ja | Xuôi Dòng：小舟でめぐるベトナム | 絵の中を漕ぐ、静かな物語の旅 | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-quyen-rieng-tu.html
+   en-US | Xuôi Dòng: Vietnam by Boat | A cozy painted river journey | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-quyen-rieng-tu.html
+   ko | Xuôi Dòng: 작은 배로 베트남 여행 | 그림 속을 노 저어 가는 느린 여행 | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-quyen-rieng-tu.html
+   do tuoi: {"advertising":false,"alcoholTobaccoOrDrugUseOrReferences":"NONE","contests":"NONE","datingAndRelationships":false,"gambling":false,"gamblingSimulated":"NONE","gunsOrOtherWeapons":"NONE","healthOrWellnessTopics":false,"kidsAgeBand":null,"lootBox":false,"medicalOrTreatmentInformation":"NONE","messagingAndChat":false,"parentalControls":false,"profanityOrCrudeHumor":"NONE","ageAssurance":false,"sexualContentGraphicAndNudity":"NONE","sexualContentOrNudity":"NONE","sharedLocation":false,"socialMedia":false,"socialMediaAgeRestricted":false,"horrorOrFearThemes":"NONE","matureOrSuggestiveThemes":"NONE","unrestrictedWebAccess":false,"userGeneratedContent":false,"violenceCartoonOrFantasy":"NONE","violenceRealisticProlongedGraphicOrSadistic":"NONE","violenceRealistic":"NONE","ageRatingOverride":"NONE","ageRatingOverrideV2":"NONE","koreaAgeRatingOverride":"NONE","gracRatingClassificationNumber":null,"developerAgeRatingInfoUrl":null}
+BAN 1.2 IOS READY_FOR_DISTRIBUTION | 2026 Nguyễn Thanh Phong | MANUAL
+   ban dung: 20
+   ko | mo ta 859 | tu khoa 힐링,감성,스토리,오프라인,여행,배,강,등불,그림,잔잔한,휴식,혼자,인디,하노이,사이공,호이안,아시아,느린,풍경,수채화,어른 | gioi thieu 73 | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-ho-tro.html | null
+     anh APP_IPHONE_67 xuoi-dong-ko-1.jpg:COMPLETE xuoi-dong-ko-2.jpg:COMPLETE xuoi-dong-ko-3.jpg:COMPLETE xuoi-dong-ko-4.jpg:COMPLETE xuoi-dong-ko-5.jpg:COMPLETE xuoi-dong-ko-6.jpg:COMPLETE xuoi-dong-ko-7.jpg:COMPLETE xuoi-dong-ko-8.jpg:COMPLETE xuoi-dong-ko-9.jpg:COMPLETE
+     anh APP_IPAD_PRO_3GEN_129 xuoi-dong-ko-1.jpg:COMPLETE xuoi-dong-ko-2.jpg:COMPLETE xuoi-dong-ko-3.jpg:COMPLETE xuoi-dong-ko-4.jpg:COMPLETE xuoi-dong-ko-5.jpg:COMPLETE xuoi-dong-ko-6.jpg:COMPLETE xuoi-dong-ko-7.jpg:COMPLETE xuoi-dong-ko-8.jpg:COMPLETE xuoi-dong-ko-9.jpg:COMPLETE
+   vi | mo ta 1573 | tu khoa thu gian,game chill,cot truyen,offline,cheo thuyen,du lich,song nuoc,long den,mien tay,ha noi,hue | gioi thieu 133 | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-ho-tro.html | null
+     anh APP_IPHONE_67 xuoi-dong-vi-1.jpg:COMPLETE xuoi-dong-vi-2.jpg:COMPLETE xuoi-dong-vi-3.jpg:COMPLETE xuoi-dong-vi-4.jpg:COMPLETE xuoi-dong-vi-5.jpg:COMPLETE xuoi-dong-vi-6.jpg:COMPLETE xuoi-dong-vi-7.jpg:COMPLETE xuoi-dong-vi-8.jpg:COMPLETE xuoi-dong-vi-9.jpg:COMPLETE
+     anh APP_IPHONE_61 xuoi-dong-vi-1.jpg:COMPLETE xuoi-dong-vi-2.jpg:COMPLETE xuoi-dong-vi-3.jpg:COMPLETE xuoi-dong-vi-4.jpg:COMPLETE xuoi-dong-vi-5.jpg:COMPLETE xuoi-dong-vi-6.jpg:COMPLETE xuoi-dong-vi-7.jpg:COMPLETE xuoi-dong-vi-8.jpg:COMPLETE xuoi-dong-vi-9.jpg:COMPLETE
+     anh APP_IPAD_PRO_3GEN_129 xuoi-dong-vi-1.jpg:COMPLETE xuoi-dong-vi-2.jpg:COMPLETE xuoi-dong-vi-3.jpg:COMPLETE xuoi-dong-vi-4.jpg:COMPLETE xuoi-dong-vi-5.jpg:COMPLETE xuoi-dong-vi-6.jpg:COMPLETE xuoi-dong-vi-7.jpg:COMPLETE xuoi-dong-vi-8.jpg:COMPLETE xuoi-dong-vi-9.jpg:COMPLETE
+   en-US | mo ta 1813 | tu khoa relaxing,story,calm,offline,rowing,river,lantern,travel,chill,wholesome,narrative,hanoi,saigon,asia | gioi thieu 151 | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-ho-tro.html | null
+     anh APP_IPAD_PRO_3GEN_129 xuoi-dong-en-1.jpg:COMPLETE xuoi-dong-en-2.jpg:COMPLETE xuoi-dong-en-3.jpg:COMPLETE xuoi-dong-en-4.jpg:COMPLETE xuoi-dong-en-5.jpg:COMPLETE xuoi-dong-en-6.jpg:COMPLETE xuoi-dong-en-7.jpg:COMPLETE xuoi-dong-en-8.jpg:COMPLETE xuoi-dong-en-9.jpg:COMPLETE
+     anh APP_IPHONE_61 xuoi-dong-en-1.jpg:COMPLETE xuoi-dong-en-2.jpg:COMPLETE xuoi-dong-en-3.jpg:COMPLETE xuoi-dong-en-4.jpg:COMPLETE xuoi-dong-en-5.jpg:COMPLETE xuoi-dong-en-6.jpg:COMPLETE xuoi-dong-en-7.jpg:COMPLETE xuoi-dong-en-8.jpg:COMPLETE xuoi-dong-en-9.jpg:COMPLETE
+     anh APP_IPHONE_67 xuoi-dong-en-1.jpg:COMPLETE xuoi-dong-en-2.jpg:COMPLETE xuoi-dong-en-3.jpg:COMPLETE xuoi-dong-en-4.jpg:COMPLETE xuoi-dong-en-5.jpg:COMPLETE xuoi-dong-en-6.jpg:COMPLETE xuoi-dong-en-7.jpg:COMPLETE xuoi-dong-en-8.jpg:COMPLETE xuoi-dong-en-9.jpg:COMPLETE
+   ja | mo ta 727 | tu khoa 癒し,リラックス,物語,旅,舟,川,灯籠,絵本,手描き,のんびり,雰囲気,ひとり,買い切り,ハノイ,サイゴン,ホイアン,アジア,ゆったり,大人,散歩,風景 | gioi thieu 61 | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-ho-tro.html | null
+     anh APP_IPHONE_67 xuoi-dong-ja-1.jpg:COMPLETE xuoi-dong-ja-2.jpg:COMPLETE xuoi-dong-ja-3.jpg:COMPLETE xuoi-dong-ja-4.jpg:COMPLETE xuoi-dong-ja-5.jpg:COMPLETE xuoi-dong-ja-6.jpg:COMPLETE xuoi-dong-ja-7.jpg:COMPLETE xuoi-dong-ja-8.jpg:COMPLETE xuoi-dong-ja-9.jpg:COMPLETE
+     anh APP_IPAD_PRO_3GEN_129 xuoi-dong-ja-1.jpg:COMPLETE xuoi-dong-ja-2.jpg:COMPLETE xuoi-dong-ja-3.jpg:COMPLETE xuoi-dong-ja-4.jpg:COMPLETE xuoi-dong-ja-5.jpg:COMPLETE xuoi-dong-ja-6.jpg:COMPLETE xuoi-dong-ja-7.jpg:COMPLETE xuoi-dong-ja-8.jpg:COMPLETE xuoi-dong-ja-9.jpg:COMPLETE
+   de-DE | mo ta 1859 | tu khoa entspannung,geschichte,ruhig,offline,rudern,fluss,laterne,reise,gemütlich,boot,hanoi,saigon,asien | gioi thieu 159 | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-ho-tro.html | null
+     anh APP_IPHONE_67 xuoi-dong-de-1.jpg:COMPLETE xuoi-dong-de-2.jpg:COMPLETE xuoi-dong-de-3.jpg:COMPLETE xuoi-dong-de-4.jpg:COMPLETE xuoi-dong-de-5.jpg:COMPLETE xuoi-dong-de-6.jpg:COMPLETE xuoi-dong-de-7.jpg:COMPLETE xuoi-dong-de-8.jpg:COMPLETE xuoi-dong-de-9.jpg:COMPLETE
+     anh APP_IPAD_PRO_3GEN_129 xuoi-dong-de-1.jpg:COMPLETE xuoi-dong-de-2.jpg:COMPLETE xuoi-dong-de-3.jpg:COMPLETE xuoi-dong-de-4.jpg:COMPLETE xuoi-dong-de-5.jpg:COMPLETE xuoi-dong-de-6.jpg:COMPLETE xuoi-dong-de-7.jpg:COMPLETE xuoi-dong-de-8.jpg:COMPLETE xuoi-dong-de-9.jpg:COMPLETE
+   fr-FR | mo ta 1852 | tu khoa détente,histoire,calme,hors ligne,rivière,bateau,lanterne,voyage,zen,cosy,récit,hanoï,saïgon,asie | gioi thieu 159 | https://ngthanhphonglife-dotcom.github.io/xuoi-dong-site/app-ho-tro.html | null
+     anh APP_IPAD_PRO_3GEN_129 xuoi-dong-fr-1.jpg:COMPLETE xuoi-dong-fr-2.jpg:COMPLETE xuoi-dong-fr-3.jpg:COMPLETE xuoi-dong-fr-4.jpg:COMPLETE xuoi-dong-fr-5.jpg:COMPLETE xuoi-dong-fr-6.jpg:COMPLETE xuoi-dong-fr-7.jpg:COMPLETE xuoi-dong-fr-8.jpg:COMPLETE xuoi-dong-fr-9.jpg:COMPLETE
+     anh APP_IPHONE_67 xuoi-dong-fr-1.jpg:COMPLETE xuoi-dong-fr-2.jpg:COMPLETE xuoi-dong-fr-3.jpg:COMPLETE xuoi-dong-fr-4.jpg:COMPLETE xuoi-dong-fr-5.jpg:COMPLETE xuoi-dong-fr-6.jpg:COMPLETE xuoi-dong-fr-7.jpg:COMPLETE xuoi-dong-fr-8.jpg:COMPLETE xuoi-dong-fr-9.jpg:COMPLETE
+   lien he duyet: ten true/true dt true mail true dang nhap false ghi chu 1001
+BAN DUNG 21:VALID:false 20:VALID:false 18:VALID:false 17:VALID:false 15:VALID:false
+PHIEN BAN 1.0.1 1.3 0.7 1.2 0.6 0.10 0.8 0.11 1.0 1.1
+GIA [["territories","USA",{"currency":"USD"}],["appPrices","",{"manual":true,"startDate":null,"endDate":null}]]
+GIA TAY [{"customerPrice":"1.99","proceeds":"1.69"},{"currency":"USD"}]
+NOI BAN {"availableInNewTerritories":true}
+   ban: 173 | khong ban: CHN VNM
+APP KHAC co lien he: true
+APP KHAC co lien he: true
+APP KHAC co lien he: true
+APP KHAC co lien he: true
+2026-12-26T02:20:28Z
+1006060589d8ae651d10b59c86a6346e9fd87d55
