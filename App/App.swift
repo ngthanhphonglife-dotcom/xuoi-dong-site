@@ -1,4 +1,5 @@
 import AVFoundation
+import StoreKit
 import UIKit
 import WebKit
 
@@ -62,8 +63,9 @@ final class GameController: UIViewController, WKNavigationDelegate, WKScriptMess
         u.add(self, name: "rung")
         u.add(self, name: "anh")
         u.add(self, name: "thuc")
+        u.add(self, name: "sao")
         cloud.synchronize()
-        u.addUserScript(WKUserScript(source: "window.XDLANG=\(js(Locale.preferredLanguages.first ?? "en"));window.XDRUNG=\(UIDevice.current.userInterfaceIdiom == .phone);window.XDMAY=\(js(saved()));", injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        u.addUserScript(WKUserScript(source: "window.XDLANG=\(js(Locale.preferredLanguages.first ?? "en"));window.XDCHU=\(traitCollection.preferredContentSizeCategory >= .extraExtraLarge);window.XDRUNG=\(UIDevice.current.userInterfaceIdiom == .phone);window.XDMAY=\(js(saved()));", injectionTime: .atDocumentStart, forMainFrameOnly: true))
         NotificationCenter.default.addObserver(forName: NSUbiquitousKeyValueStore.didChangeExternallyNotification, object: cloud, queue: .main) { [weak self] _ in
             guard let self = self else { return }
             self.web.evaluateJavaScript("window.xdMay&&xdMay(\(self.js(self.saved())))")
@@ -128,6 +130,8 @@ final class GameController: UIViewController, WKNavigationDelegate, WKScriptMess
         switch m.name {
         case "anh": if let s = m.body as? String, let d = Data(base64Encoded: s), let i = UIImage(data: d) { chiaSe(i) }
         case "thuc": UIApplication.shared.isIdleTimerDisabled = (m.body as? Bool) ?? false
+        // Bảng chấm sao có sẵn của Apple. Máy tự quyết có hiện hay không, tối đa ba lần một năm
+        case "sao": if presentedViewController == nil, let s = view.window?.windowScene { AppStore.requestReview(in: s) }
         case "rung": if let k = m.body as? String { rung(k) }
         case "luu":
             for (k, v) in (m.body as? [String: String]) ?? [:] where k.hasPrefix("xuoidong") && v.utf8.count < 60_000 { cloud.set(v, forKey: k) }
