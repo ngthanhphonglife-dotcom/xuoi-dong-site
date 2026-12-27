@@ -51,8 +51,20 @@ jobs:
             for c in lung-tam dong-ho van-phuc non-hue non-nuoc thanh-ha chinh-chieng bau-truc tuong-binh-hiep dinh-yen thot-not giay-do huong duc-dong muoi tet; do
               chay nghe-$c 24 -lnjs "localStorage.setItem('ln_film','1');window.__film&&__film.stop();localStorage.removeItem('ln_s_$c');localStorage.setItem('ln_cur','null');setTimeout(()=>{const b=document.querySelector('[data-id=$c]');if(!b)return LNLOG('LOI khong thay nut $c');b.click();setTimeout(()=>{const f=document.getElementById('fr'),w=f.contentWindow,d=f.contentDocument,m=d.querySelector('#pats button,#shapes button,#go,#menu button');if(m)m.click();w.eval('LN.audio()');let n=0,t=performance.now();const k=()=>{n++;requestAnimationFrame(k)};k();let n1=0;setTimeout(()=>{n1=n},3000);setTimeout(()=>LNLOG('$c '+(n1/3).toFixed(0)+' roi '+((n-n1)/3).toFixed(0)+' hinh/giay, tai tho '+document.getElementById('sa').offsetHeight+', am thanh '+w.eval('LN.ac()')+', chu '+d.documentElement.lang+', luu '+Object.keys(localStorage).length),6000);setTimeout(()=>{const o=[],go=()=>{if(!w.eval('window.__b&&!!document.getElementById(\"bc\")')||o.length>7)return LNLOG('KHAU $c '+o.join(' '));const a=n;setTimeout(()=>{o.push(Math.round((n-a)/1.6));w.eval('__b.next()');setTimeout(go,400)},1600)};go()},6100)},3000)},1500)"
             done
+            # bưu thiếp: mở bảng chia sẻ thật của iOS, trên iPhone rồi iPad
+            TH="$(cat probe/thu-thiep.js)"; chay thiep-iphone 26 -lnjs "$TH"
+            /usr/libexec/PlistBuddy -c "Print NSPhotoLibraryAddUsageDescription" "$APP/Info.plist" >> $LOG/ket-qua.txt 2>&1 || true
+            xcrun simctl shutdown $D || true
+            D=$(xcrun simctl list devices available -j | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['devices'];c=[(k,x['udid'],x['name']) for k in d if 'iOS-' in k for x in d[k] if x['name'].startswith('iPad Pro 13')] or [(k,x['udid'],x['name']) for k in d if 'iOS-' in k for x in d[k] if x['name'].startswith('iPad')]
+          c.sort();print(c[-1][1]);print(c[-1][2],file=sys.stderr)" 2>> $LOG/ket-qua.txt)
+            kill $L || true; xcrun simctl boot $D; xcrun simctl bootstatus $D -b > /dev/null; xcrun simctl install $D "$APP"
+            xcrun simctl spawn $D log stream --predicate 'eventMessage contains "LNLOG"' --style compact >> /tmp/ln.txt 2>&1 & L=$!
+            chay ipad-hanh-trinh 20 -lnjs "localStorage.setItem('ln_film','1');window.__film&&__film.stop()"; chay thiep-ipad 30 -lnjs "$TH"
+            xcrun simctl spawn $D launchctl list | grep -c vn.langnghe.game | sed 's/^/iPad con chay: /' >> $LOG/ket-qua.txt || true
           fi
-          kill $L || true; grep LNLOG /tmp/ln.txt | grep -v 'performance.now' | sed 's/.*LNLOG/LNLOG/' | tail -60 >> $LOG/ket-qua.txt || true
+          kill $L || true; grep LNLOG /tmp/ln.txt | grep -v 'performance.now' | sed 's/.*LNLOG/LNLOG/' | tail -70 >> $LOG/ket-qua.txt || true
       - name: Hỏi App Store Connect
         id: asc
         if: ${{ steps.prep.outputs.asc == 'yes' }}
