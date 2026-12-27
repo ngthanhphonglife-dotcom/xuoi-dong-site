@@ -1,0 +1,51 @@
+Xcode 26.6
+Build version 17F113
+GAME_KEY: co
+APPSTORE_KEY_ID: co
+APPSTORE_ISSUER_ID: co
+APPSTORE_API_KEY_P8: co
+Mo goi game: duoc
+som: Đã có app trên App Store Connect
+som: Bản số 13: VALID
+som: Bản số 11: VALID
+som: Bản số 10: VALID
+Bien dich: duoc
+2026-12-27 21:08:58.665 appintentsmetadataprocessor[2243:10180] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+ 32M
+iPhone 17 Pro [26, 5]
+bo nho o man hinh dau: 257 MB
+bo nho tl: 175 MB
+bo nho mcc: 294 MB
+bo nho sd: 267 MB
+bo nho tn: 266 MB
+bo nho hue: 279 MB
+bo nho dl: 249 MB
+bo nho nt: 290 MB
+bo nho hg: 253 MB
+bo nho lg: 245 MB
+bo nho ag: 254 MB
+bo nho ls: 259 MB
+bo nho bt: 250 MB
+bo nho sau khi di het cac vung: 271 MB
+MNLOG""
+MNLOG mo lai: am thanh running, chu en, tranh 59
+MNLOG tl buoc 2 59 hinh/giay, am thanh running, tranh 59
+MNLOG mcc buoc 3 60 hinh/giay, am thanh running, tranh 125
+MNLOG sd buoc 8 60 hinh/giay, am thanh running, tranh 117
+MNLOG tn buoc 3 59 hinh/giay, am thanh running, tranh 129
+MNLOG hue buoc 2 59 hinh/giay, am thanh running, tranh 130
+MNLOG dl buoc 2 60 hinh/giay, am thanh running, tranh 134
+MNLOG nt buoc 6 53 hinh/giay, am thanh running, tranh 127
+MNLOG hg buoc 5 57 hinh/giay, am thanh running, tranh 118
+MNLOG lg buoc 3 58 hinh/giay, am thanh running, tranh 117
+MNLOG ag buoc 5 60 hinh/giay, am thanh running, tranh 142
+MNLOG ls buoc 5 53 hinh/giay, am thanh running, tranh 138
+MNLOG bt buoc 8 60 hinh/giay, am thanh running, tranh 149
+MNLOG di het cac vung, tranh con 138
+Đã có app trên App Store Connect
+Bản số 13: VALID
+Bản số 11: VALID
+Bản số 10: VALID
+Nhóm thử: Nội bộ (nội bộ)
+TESTFLIGHT: da gui ban so 14
+Lan chay 14, 2026-12-27T21:36:22Z, 43e334a76bf111b6143b9889065d2e113a9a45f6
