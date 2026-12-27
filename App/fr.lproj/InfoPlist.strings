@@ -1,1 +1,2 @@
 "CFBundleDisplayName" = "Artisans";
+"NSPhotoLibraryAddUsageDescription" = "Enregistre la carte postale que vous avez faite dans vos photos.";

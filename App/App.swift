@@ -60,6 +60,7 @@ final class GameController: UIViewController, WKNavigationDelegate, WKUIDelegate
         if UIDevice.current.userInterfaceIdiom == .phone { u.add(self, name: "rung") }
         // Tiến trình chơi đã giữ trong iCloud riêng của người chơi. Không có iCloud thì game vẫn lưu trên máy như thường
         u.add(self, name: "luu")
+        u.add(self, name: "thiep")
         cloud.synchronize()
         u.addUserScript(WKUserScript(source: "window.LNMAY=\(js(saved()))", injectionTime: .atDocumentStart, forMainFrameOnly: true))
         NotificationCenter.default.addObserver(forName: NSUbiquitousKeyValueStore.didChangeExternallyNotification, object: cloud, queue: .main) { [weak self] _ in
@@ -119,6 +120,16 @@ final class GameController: UIViewController, WKNavigationDelegate, WKUIDelegate
     func userContentController(_ u: WKUserContentController, didReceive m: WKScriptMessage) {
         if m.name == "luu" {
             for (k, v) in (m.body as? [String: String]) ?? [:] where k.hasPrefix("ln_") || k == "langnghe1" { if v.utf8.count < 60_000 { cloud.set(k == "ln_done" ? union(cloud.string(forKey: k), v) : v, forKey: k) } }
+            return
+        }
+        // Bưu thiếp: mở bảng chia sẻ của iPhone. Ảnh chỉ đi tới nơi người chơi tự chọn
+        if m.name == "thiep" {
+            guard let s = m.body as? String, s.utf8.count < 12_000_000, let d = Data(base64Encoded: s), let img = UIImage(data: d), presentedViewController == nil else { return }
+            let v = UIActivityViewController(activityItems: [img], applicationActivities: nil)
+            v.popoverPresentationController?.sourceView = view
+            v.popoverPresentationController?.sourceRect = CGRect(x: view.bounds.midX, y: view.bounds.midY, width: 1, height: 1)
+            v.popoverPresentationController?.permittedArrowDirections = []
+            present(v, animated: true)
             return
         }
         guard m.name == "rung" else { NSLog("LNLOG %@", String(describing: m.body)); return }

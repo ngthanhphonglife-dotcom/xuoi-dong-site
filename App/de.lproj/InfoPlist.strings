@@ -1,1 +1,2 @@
 "CFBundleDisplayName" = "Handwerk";
+"NSPhotoLibraryAddUsageDescription" = "Speichert die von dir gestaltete Postkarte in deinen Fotos.";

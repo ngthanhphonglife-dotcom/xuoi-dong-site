@@ -5,7 +5,7 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.0"
-    MARKETING_VERSION: "1.0"
+    MARKETING_VERSION: "1.1"
     CURRENT_PROJECT_VERSION: "1"
 targets:
   LangNghe:
@@ -30,6 +30,7 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         LSApplicationCategoryType: public.app-category.casual-games
         ITSAppUsesNonExemptEncryption: false
+        NSPhotoLibraryAddUsageDescription: Saves the postcard you made to your photos.
         UILaunchScreen: { UIColorName: Launch }
         UIStatusBarHidden: true
         UIApplicationSupportsIndirectInputEvents: true
