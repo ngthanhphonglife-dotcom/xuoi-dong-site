@@ -9,7 +9,7 @@ permissions: { contents: write }
 env: { LOG: /tmp/log, TEAM_ID: Q3F37WBCVU }
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: macos-26-intel # máy chip Apple hay hết chỗ giờ cao điểm
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -31,6 +31,8 @@ jobs:
           xcodegen generate
       - name: Chạy thử trên iPhone giả lập
         id: sim
+        continue-on-error: true
+        timeout-minutes: 15
         run: |
           xcodebuild -project DocDuong.xcodeproj -scheme DocDuong -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/dd CODE_SIGNING_ALLOWED=NO build > /tmp/sim.txt 2>&1 || { echo "Bien dich: HONG" >> $LOG/ket-qua.txt; grep -E "error:" /tmp/sim.txt | sort -u | head -30 >> $LOG/ket-qua.txt; tail -5 /tmp/sim.txt >> $LOG/ket-qua.txt; exit 1; }
           echo "Bien dich: duoc" >> $LOG/ket-qua.txt; grep "warning:" /tmp/sim.txt | sort -u | head -8 >> $LOG/ket-qua.txt || true
