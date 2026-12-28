@@ -1,0 +1,179 @@
+MA APP 6851197636
+SO NUOC BAN 173 | co gia 175
+BANG {"tong-ipad":{"co":173,"rong":0,"loi":0,"dai":100},"tong":{"co":173,"rong":0,"loi":0,"dai":100},"game":{"co":173,"rong":0,"loi":0,"dai":100},"game-ipad":{"co":173,"rong":0,"loi":0,"dai":100},"phieu-luu-ipad":{"co":173,"rong":0,"loi":0,"dai":100},"phieu-luu":{"co":173,"rong":0,"loi":0,"dai":100},"casual":{"co":173,"rong":0,"loi":0,"dai":100},"casual-ipad":{"co":172,"rong":1,"loi":0,"dai":100}}
+MA TRA LOI {"tra200":173,"rss200":1384}
+NUOC {"k":"USA","c":"us","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"JPN","c":"jp","tt":["AVAILABLE"],"asc":{"g":"300","nhan":"232","te":"JPY"},"v":"1.3","gia":"¥300","so":300,"te":"JPY","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"KOR","c":"kr","tt":["AVAILABLE"],"asc":{"g":"3300","nhan":"2550","te":"KRW"},"v":"1.3","gia":"￦3,300","so":3300,"te":"KRW","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"GBR","c":"gb","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"GBP"},"v":"1.3","gia":"£1.99","so":1.99,"te":"GBP","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"DEU","c":"de","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.42","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"FRA","c":"fr","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"CAN","c":"ca","tt":["AVAILABLE"],"asc":{"g":"2.99","nhan":"2.54","te":"CAD"},"v":"1.3","gia":"$2.99","so":2.99,"te":"CAD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"AUS","c":"au","tt":["AVAILABLE"],"asc":{"g":"2.99","nhan":"2.31","te":"AUD"},"v":"1.3","gia":"$2.99","so":2.99,"te":"AUD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"TWN","c":"tw","tt":["AVAILABLE"],"asc":{"g":"60","nhan":"47","te":"TWD"},"v":"1.3","gia":"$60.00","so":60,"te":"TWD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"HKG","c":"hk","tt":["AVAILABLE"],"asc":{"g":"18.0","nhan":"15.3","te":"HKD"},"v":"1.3","gia":"HK$ 18.00","so":18,"te":"HKD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SGP","c":"sg","tt":["AVAILABLE"],"asc":{"g":"2.98","nhan":"2.32","te":"SGD"},"v":"1.3","gia":"S$ 2.98","so":2.98,"te":"SGD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ITA","c":"it","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.38","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ESP","c":"es","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.39","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"NLD","c":"nl","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.4","te":"EUR"},"v":"1.3","gia":"€ 1,99","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SWE","c":"se","tt":["AVAILABLE"],"asc":{"g":"29.0","nhan":"19.72","te":"SEK"},"v":"1.3","gia":"29,00 kr","so":29,"te":"SEK","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"CHE","c":"ch","tt":["AVAILABLE"],"asc":{"g":"2.0","nhan":"1.57","te":"CHF"},"v":"1.3","gia":"CHF 2.00","so":2,"te":"CHF","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"THA","c":"th","tt":["AVAILABLE"],"asc":{"g":"79.0","nhan":"62.76","te":"THB"},"v":"1.3","gia":"฿79.00","so":79,"te":"THB","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MYS","c":"my","tt":["AVAILABLE"],"asc":{"g":"9.9","nhan":"7.79","te":"MYR"},"v":"1.3","gia":"RM9.90","so":9.9,"te":"MYR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"IDN","c":"id","tt":["AVAILABLE"],"asc":{"g":"39000","nhan":"29865","te":"IDR"},"v":"1.3","gia":"Rp 39ribu","so":39000,"te":"IDR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"PHL","c":"ph","tt":["AVAILABLE"],"asc":{"g":"129.0","nhan":"97.9","te":"PHP"},"v":"1.3","gia":"₱ 129.00","so":129,"te":"PHP","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"IND","c":"in","tt":["AVAILABLE"],"asc":{"g":"199.0","nhan":"143.35","te":"INR"},"v":"1.3","gia":"₹ 199","so":199,"te":"INR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BRA","c":"br","tt":["AVAILABLE"],"asc":{"g":"12.9","nhan":"9.58","te":"BRL"},"v":"1.3","gia":"R$ 12,90","so":12.9,"te":"BRL","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MEX","c":"mx","tt":["AVAILABLE"],"asc":{"g":"39.0","nhan":"28.58","te":"MXN"},"v":"1.3","gia":"$39.00","so":39,"te":"MXN","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"POL","c":"pl","tt":["AVAILABLE"],"asc":{"g":"9.99","nhan":"6.9","te":"PLN"},"v":"1.3","gia":"9,99 zł","so":9.99,"te":"PLN","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"TUR","c":"tr","tt":["AVAILABLE"],"asc":{"g":"119.99","nhan":"82.87","te":"TRY"},"v":"1.3","gia":"₺119,99","so":119.99,"te":"TRY","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"NZL","c":"nz","tt":["AVAILABLE"],"asc":{"g":"3.99","nhan":"2.95","te":"NZD"},"v":"1.3","gia":"$3.99","so":3.99,"te":"NZD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BEL","c":"be","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.4","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"AUT","c":"at","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"DNK","c":"dk","tt":["AVAILABLE"],"asc":{"g":"19.0","nhan":"12.92","te":"DKK"},"v":"1.3","gia":"19,00 kr","so":19,"te":"DKK","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"NOR","c":"no","tt":["AVAILABLE"],"asc":{"g":"29.0","nhan":"19.72","te":"NOK"},"v":"1.3","gia":"29,00 kr","so":29,"te":"NOK","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"FIN","c":"fi","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.35","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"IRL","c":"ie","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.38","te":"EUR"},"v":"1.3","gia":"€1.99","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"PRT","c":"pt","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.38","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"CZE","c":"cz","tt":["AVAILABLE"],"asc":{"g":"49.0","nhan":"34.42","te":"CZK"},"v":"1.3","gia":"49,00 Kč","so":49,"te":"CZK","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"HUN","c":"hu","tt":["AVAILABLE"],"asc":{"g":"999","nhan":"669","te":"HUF"},"v":"1.3","gia":"HUF999.00","so":999,"te":"HUF","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"GRC","c":"gr","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.36","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ISR","c":"il","tt":["AVAILABLE"],"asc":{"g":"4.9","nhan":"4.17","te":"ILS"},"v":"1.3","gia":"₪4.90","so":4.9,"te":"ILS","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SAU","c":"sa","tt":["AVAILABLE"],"asc":{"g":"9.99","nhan":"7.38","te":"SAR"},"v":"1.3","gia":"SAR 9.99","so":9.99,"te":"SAR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ARE","c":"ae","tt":["AVAILABLE"],"asc":{"g":"7.99","nhan":"6.47","te":"AED"},"v":"1.3","gia":"AED 7.99","so":7.99,"te":"AED","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"KHM","c":"kh","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.54","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"LAO","c":"la","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.54","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MAC","c":"mo","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"LUX","c":"lu","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.45","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"RUS","c":"ru","tt":["AVAILABLE"],"asc":{"g":"199.0","nhan":"138.65","te":"RUB"},"v":"1.3","gia":"199,00 ₽","so":199,"te":"RUB","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ZAF","c":"za","tt":["AVAILABLE"],"asc":{"g":"39.99","nhan":"29.56","te":"ZAR"},"v":"1.3","gia":"R39.99","so":39.99,"te":"ZAR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"PAK","c":"pk","tt":["AVAILABLE"],"asc":{"g":"500.0","nhan":"425.0","te":"PKR"},"v":"1.3","gia":"Rs 500.00","so":500,"te":"PKR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"CHL","c":"cl","tt":["AVAILABLE"],"asc":{"g":"1990","nhan":"1421","te":"CLP"},"v":"1.3","gia":"$1.990","so":1990,"te":"CLP","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"NPL","c":"np","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.47","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"PAN","c":"pa","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"LKA","c":"lk","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ROU","c":"ro","tt":["AVAILABLE"],"asc":{"g":"9.99","nhan":"7.02","te":"RON"},"v":"1.3","gia":"9,99 lei","so":9.99,"te":"RON","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MDV","c":"mv","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"UKR","c":"ua","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"USD"},"v":"1.3","gia":"1,99 USD","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"KWT","c":"kw","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"HRV","c":"hr","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.35","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"CRI","c":"cr","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SVK","c":"sk","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.38","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"LBN","c":"lb","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"QAT","c":"qa","tt":["AVAILABLE"],"asc":{"g":"7.99","nhan":"6.79","te":"QAR"},"v":"1.3","gia":"QAR 7.99","so":7.99,"te":"QAR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SVN","c":"si","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.39","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SRB","c":"rs","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"COL","c":"co","tt":["AVAILABLE"],"asc":{"g":"7900.0","nhan":"5642.86","te":"COP"},"v":"1.3","gia":"$ 7.900,00","so":7900,"te":"COP","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"VEN","c":"ve","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"GTM","c":"gt","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ARG","c":"ar","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SLV","c":"sv","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"PER","c":"pe","tt":["AVAILABLE"],"asc":{"g":"9.9","nhan":"7.13","te":"PEN"},"v":"1.3","gia":"S/ 9.90","so":9.9,"te":"PEN","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"DOM","c":"do","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ECU","c":"ec","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"HND","c":"hn","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"JAM","c":"jm","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"NIC","c":"ni","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"PRY","c":"py","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"URY","c":"uy","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.66","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"EGY","c":"eg","tt":["AVAILABLE"],"asc":{"g":"119.99","nhan":"89.47","te":"EGP"},"v":"1.3","gia":"EGP 119.99","so":119.99,"te":"EGP","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"KAZ","c":"kz","tt":["AVAILABLE"],"asc":{"g":"999.0","nhan":"732.03","te":"KZT"},"v":"1.3","gia":"999.00₸","so":999,"te":"KZT","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"EST","c":"ee","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.36","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"LVA","c":"lv","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.4","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"LTU","c":"lt","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.4","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MLT","c":"mt","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.43","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MDA","c":"md","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ARM","c":"am","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BWA","c":"bw","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.48","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BGR","c":"bg","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"CIV","c":"ci","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.39","te":"USD"},"v":"1.3","gia":"1,99 $US","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"JOR","c":"jo","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"KEN","c":"ke","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.45","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MKD","c":"mk","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MDG","c":"mg","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MLI","c":"ml","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MUS","c":"mu","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.47","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"NER","c":"ne","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SEN","c":"sn","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.43","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"TUN","c":"tn","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"UGA","c":"ug","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.36","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"AIA","c":"ai","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BHS","c":"bs","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.54","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ATG","c":"ag","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BRB","c":"bb","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.44","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BMU","c":"bm","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"VGB","c":"vg","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"CYM","c":"ky","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"DMA","c":"dm","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"GRD","c":"gd","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MSR","c":"ms","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"KNA","c":"kn","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"LCA","c":"lc","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"VCT","c":"vc","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"TTO","c":"tt","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"TCA","c":"tc","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"GUY","c":"gy","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SUR","c":"sr","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.54","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BLZ","c":"bz","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BOL","c":"bo","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"CYP","c":"cy","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.42","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ISL","c":"is","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.36","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BHR","c":"bh","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.54","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BRN","c":"bn","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"NGA","c":"ng","tt":["AVAILABLE"],"asc":{"g":"3200.0","nhan":"2530.23","te":"NGN"},"v":"1.3","gia":"₦ 3,200.00","so":3200,"te":"NGN","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"OMN","c":"om","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.61","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"DZA","c":"dz","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"AGO","c":"ao","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BLR","c":"by","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"UZB","c":"uz","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.51","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"LBY","c":"ly","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"AZE","c":"az","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.43","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MMR","c":"mm","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"YEM","c":"ye","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"TZA","c":"tz","tt":["AVAILABLE"],"asc":{"g":"5900.0","nhan":"4122.5","te":"TZS"},"v":"1.3","gia":"5,900.00 TZS","so":5900,"te":"TZS","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"GHA","c":"gh","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"CMR","c":"cm","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"USD"},"v":"1.3","gia":"1,99 $US","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ALB","c":"al","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BEN","c":"bj","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.43","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BTN","c":"bt","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.61","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BFA","c":"bf","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"CPV","c":"cv","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"TCD","c":"td","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"COG","c":"cg","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.43","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"FJI","c":"fj","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"GMB","c":"gm","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"GNB","c":"gw","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"KGZ","c":"kg","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.51","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"LBR","c":"lr","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MWI","c":"mw","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MRT","c":"mr","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"FSM","c":"fm","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MNG","c":"mn","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MOZ","c":"mz","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"NAM","c":"na","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"PLW","c":"pw","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"PNG","c":"pg","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"STP","c":"st","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SYC","c":"sc","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SLE","c":"sl","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SLB","c":"sb","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"SWZ","c":"sz","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"TJK","c":"tj","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.5","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"TKM","c":"tm","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ZWE","c":"zw","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.39","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"NRU","c":"nr","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"TON","c":"to","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"VUT","c":"vu","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"AFG","c":"af","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"BIH","c":"ba","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.45","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"COD","c":"cd","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"GAB","c":"ga","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"GEO","c":"ge","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.43","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"IRQ","c":"iq","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MNE","c":"me","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.69","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"MAR","c":"ma","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.41","te":"USD"},"v":"1.3","gia":"$1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"RWA","c":"rw","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.43","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"ZMB","c":"zm","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.46","te":"USD"},"v":"1.3","gia":"USD 1.99","so":1.99,"te":"USD","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+NUOC {"k":"XKS","c":"xk","tt":["AVAILABLE"],"asc":{"g":"1.99","nhan":"1.43","te":"EUR"},"v":"1.3","gia":"1,99 €","so":1.99,"te":"EUR","sao":0,"luot":0,"ngay":"2026-12-28T01:52:15Z"}
+2026-12-28T06:22:45Z
+8dc47360b5b516aa6310186f6ab120b1c70144a8
