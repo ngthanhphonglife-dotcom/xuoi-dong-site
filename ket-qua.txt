@@ -1,0 +1,127 @@
+Xcode 26.6
+Build version 17F113
+GAME_KEY: co
+APPSTORE_KEY_ID: co
+APPSTORE_ISSUER_ID: co
+APPSTORE_API_KEY_P8: co
+Mo goi game: duoc
+Bien dich: duoc
+2026-12-29 13:23:46.985 appintentsmetadataprocessor[2334:10448] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+ 21M
+iPhone 17 Pro [26, 5]
+Đã có app trên App Store Connect
+Bản số 20: VALID
+Bản số 17: VALID
+Bản số 15: VALID
+Nhóm thử: noibo (nội bộ)
+DDLOG chay xe giay 20: 39 hinh/giay, ve 1.2 ms, net 2.00, X 1720, chang 0
+DDLOG chay xe giay 22: 40 hinh/giay, ve 1.6 ms, net 2.00, X 1720, chang 0
+DDLOG chay xe giay 24: 49 hinh/giay, ve 0.9 ms, net 2.00, X 1813, chang 0
+DDLOG chay xe giay 26: 43 hinh/giay, ve 0.8 ms, net 2.00, X 2241, chang 0
+DDLOG chay xe giay 28: 57 hinh/giay, ve 1.3 ms, net 2.00, X 2670, chang 0
+DDLOG chay xe giay 30: 60 hinh/giay, ve 0.8 ms, net 2.00, X 3090, chang 0
+DDLOG chay xe giay 32: 60 hinh/giay, ve 1.0 ms, net 2.00, X 3500, chang 0
+DDLOG chay xe giay 34: 60 hinh/giay, ve 0.9 ms, net 2.00, X 3600, chang 0
+DDLOG chay xe giay 36: 60 hinh/giay, ve 1.0 ms, net 2.00, X 3600, chang 0
+DDLOG chay xe giay 38: 55 hinh/giay, ve 0.9 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 40: 60 hinh/giay, ve 0.6 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 42: 59 hinh/giay, ve 0.6 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 44: 59 hinh/giay, ve 0.6 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 46: 60 hinh/giay, ve 0.5 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 48: 60 hinh/giay, ve 0.3 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 50: 60 hinh/giay, ve 0.5 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 52: 60 hinh/giay, ve 0.5 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 54: 60 hinh/giay, ve 0.5 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 56: 60 hinh/giay, ve 0.4 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 58: 60 hinh/giay, ve 0.3 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 60: 60 hinh/giay, ve 0.4 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 62: 59 hinh/giay, ve 0.3 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 64: 60 hinh/giay, ve 0.4 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 66: 60 hinh/giay, ve 0.1 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 68: 59 hinh/giay, ve 0.2 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 70: 60 hinh/giay, ve 0.4 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 72: 60 hinh/giay, ve 0.2 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 74: 60 hinh/giay, ve 0.2 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 76: 60 hinh/giay, ve 0.4 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 78: 60 hinh/giay, ve 0.4 ms, net 2.00, X 0, chang 1
+DDLOG chay xe giay 80: 60 hinh/giay, ve 0.6 ms, net 2.00, X 0, chang 1
+DDLOG MO XONG 1944 ms
+DDLOG ban hang giay 2: 48 hinh/giay, ve 2.1 ms, net 2.00, X 0, chang 11
+DDLOG ban hang giay 4: 26 hinh/giay, ve 1.9 ms, net 2.00, X 0, chang 11
+DDLOG ban hang giay 6: 24 hinh/giay, ve 3.0 ms, net 1.50, X 0, chang 11
+DDLOG ban hang giay 8: 54 hinh/giay, ve 1.5 ms, net 1.50, X 0, chang 11
+DDLOG ban hang giay 10: 47 hinh/giay, ve 1.8 ms, net 1.50, X 0, chang 11
+DDLOG ban hang giay 12: 60 hinh/giay, ve 1.9 ms, net 1.50, X 0, chang 11
+DDLOG ban hang giay 14: 60 hinh/giay, ve 1.6 ms, net 1.50, X 0, chang 11
+DDLOG ban hang giay 16: 59 hinh/giay, ve 1.5 ms, net 1.50, X 0, chang 11
+DDLOG ban hang giay 18: 60 hinh/giay, ve 1.4 ms, net 1.50, X 0, chang 11
+DDLOG MO XONG 1608 ms
+DDLOG ha noi giay 2: 13 hinh/giay, ve 3.3 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 4: 37 hinh/giay, ve 1.3 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 6: 50 hinh/giay, ve 0.6 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 8: 48 hinh/giay, ve 0.7 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 10: 48 hinh/giay, ve 0.5 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 12: 49 hinh/giay, ve 0.5 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 14: 44 hinh/giay, ve 0.7 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 16: 45 hinh/giay, ve 0.7 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 18: 42 hinh/giay, ve 0.6 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 20: 37 hinh/giay, ve 0.7 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 22: 40 hinh/giay, ve 0.6 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 24: 38 hinh/giay, ve 0.8 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 26: 31 hinh/giay, ve 0.9 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 28: 33 hinh/giay, ve 0.7 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 30: 33 hinh/giay, ve 0.9 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 32: 29 hinh/giay, ve 1.2 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 34: 32 hinh/giay, ve 1.0 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 36: 35 hinh/giay, ve 0.7 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 38: 30 hinh/giay, ve 0.7 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 40: 33 hinh/giay, ve 0.7 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 42: 32 hinh/giay, ve 0.6 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 44: 27 hinh/giay, ve 1.0 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 46: 26 hinh/giay, ve 0.6 ms, net 2.00, X 0, chang 74
+DDLOG ha noi giay 48: 22 hinh/giay, ve 0.7 ms, net 2.00, X 0, chang 74
+DDLOG MO XONG 2081 ms
+DDLOG('am thanh: '+c.state+', dong ho '+c.currentTime.toFixed(1)+', to nhat '+m.toFixed(3)+', bo '+bo)},1000)"
+DDLOG('am thanh: '+c.state+', dong ho '+c.currentTime.toFixed(1)+', to nhat '+m.toFixed(3)+', bo '+bo)},1000)" }
+DDLOG MO XONG 1323 ms
+DDLOG am thanh: running, dong ho 1.0, to nhat 0.000, bo 1
+DDLOG am thanh: running, dong ho 2.0, to nhat 0.068, bo 1
+DDLOG am thanh: running, dong ho 3.0, to nhat 0.156, bo 1
+DDLOG am thanh: running, dong ho 4.0, to nhat 0.213, bo 1
+DDLOG am thanh: running, dong ho 5.0, to nhat 0.270, bo 1
+DDLOG am thanh: running, dong ho 6.0, to nhat 0.286, bo 1
+DDLOG am thanh: running, dong ho 7.0, to nhat 0.308, bo 1
+DDLOG am thanh: running, dong ho 8.0, to nhat 0.297, bo 1
+DDLOG am thanh: running, dong ho 9.0, to nhat 0.276, bo 1
+DDLOG am thanh: running, dong ho 10.0, to nhat 0.442, bo 1
+DDLOG am thanh: running, dong ho 10.9, to nhat 0.293, bo 1
+DDLOG am thanh: running, dong ho 11.9, to nhat 0.160, bo 1
+DDLOG am thanh: running, dong ho 12.9, to nhat 0.154, bo 1
+DDLOG am thanh: running, dong ho 14.0, to nhat 0.063, bo 1
+DDLOG am thanh: running, dong ho 14.7, to nhat 0.070, bo 1
+DDLOG am thanh: suspended, dong ho 15.5, to nhat 0.068, bo 1
+DDLOG am thanh: running, dong ho 0.9, to nhat 0.000, bo 2
+DDLOG am thanh: running, dong ho 1.9, to nhat 0.055, bo 2
+DDLOG am thanh: running, dong ho 2.9, to nhat 0.138, bo 2
+DDLOG am thanh: running, dong ho 3.9, to nhat 0.266, bo 2
+DDLOG am thanh: running, dong ho 4.9, to nhat 0.098, bo 2
+DDLOG am thanh: running, dong ho 5.9, to nhat 0.041, bo 2
+DDLOG am thanh: running, dong ho 6.9, to nhat 0.057, bo 2
+DDLOG am thanh: running, dong ho 7.9, to nhat 0.100, bo 2
+DDLOG am thanh: running, dong ho 8.9, to nhat 0.058, bo 2
+DDLOG am thanh: running, dong ho 9.9, to nhat 0.035, bo 2
+DDLOG am thanh: running, dong ho 10.9, to nhat 0.085, bo 2
+DDLOG am thanh: running, dong ho 11.8, to nhat 0.042, bo 2
+DDLOG am thanh: suspended, dong ho 11.9, to nhat 0.039, bo 2
+DDLOG am thanh: running, dong ho 0.6, to nhat 0.000, bo 3
+DDLOG am thanh: running, dong ho 1.6, to nhat 0.283, bo 3
+DDLOG am thanh: running, dong ho 2.6, to nhat 0.062, bo 3
+DDLOG am thanh: running, dong ho 3.6, to nhat 0.198, bo 3
+DDLOG am thanh: running, dong ho 4.6, to nhat 0.038, bo 3
+DDLOG am thanh: running, dong ho 5.6, to nhat 0.112, bo 3
+DDLOG am thanh: running, dong ho 6.6, to nhat 0.058, bo 3
+DDLOG am thanh: running, dong ho 7.6, to nhat 0.098, bo 3
+DDLOG am thanh: running, dong ho 8.6, to nhat 0.068, bo 3
+DDLOG am thanh: running, dong ho 9.6, to nhat 0.072, bo 3
+DDLOG am thanh: running, dong ho 10.6, to nhat 0.037, bo 3
+Lan chay 21, 2026-12-29T13:38:10Z, 5c135d0b89927a4769fa551eab416e1ed9afd3ad
