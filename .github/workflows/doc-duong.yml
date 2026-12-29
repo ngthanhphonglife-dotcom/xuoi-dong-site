@@ -54,7 +54,7 @@ jobs:
             DO="const t0=performance.now();let n=0,t=t0;const f=()=>{n++;requestAnimationFrame(f)};f();setInterval(()=>{const u=performance.now();DDLOG('TEN giay '+((u-t0)/1000).toFixed(0)+': '+(n*1000/(u-t)).toFixed(0)+' hinh/giay, ve '+(G.ms||0).toFixed(1)+' ms, net '+(document.querySelector('#cv').width/innerWidth).toFixed(2)+', X '+G.X.toFixed(0)+', chang '+(sv()?sv().p:'-'));n=0;t=u},2000)"
             chay 2-chay-xe 24 -ddthu 1 -ddjs "setSv({me:'man',p:0,v:2,tien:150000,m:{}});${DO/TEN/chay xe}"
             chay 3-ban-hang 24 -ddthu 1 -ddjs "setSv({me:'sang',p:11,v:2,tien:150000,m:{},deco:'d-denlong',so:['c0']});${DO/TEN/ban hang}"
-            chay 5-nghe-an 24 -ddthu 1 -ddjs "setSv({me:'sang',p:61,v:2,tien:150000,m:{day:1,xem:1,bay:1}});${DO/TEN/nghe an}"
+            chay 5-ha-noi 24 -ddthu 1 -ddjs "setSv({me:'sang',p:74,v:2,tien:150000,m:{day:1,xem:1,bay:1}});${DO/TEN/ha noi}"
             chay 4-ban-do 12 -ddthu 1 -ddjs "setSv({me:'man',p:2,v:2,tien:150000,m:{},so:['c0']});setTimeout(()=>document.querySelector('#bbd').click(),1500)"
           fi
           kill $L || true
