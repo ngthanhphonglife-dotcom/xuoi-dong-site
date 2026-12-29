@@ -59,6 +59,7 @@ final class GameController: UIViewController, WKNavigationDelegate, WKScriptMess
         c.mediaTypesRequiringUserActionForPlayback = []
         c.preferences.isTextInteractionEnabled = false
         c.userContentController.add(self, name: "rung")
+        c.userContentController.add(self, name: "anh")
         #if DEBUG
         if ProcessInfo.processInfo.arguments.contains("-ddthu") { home = URL(string: "docduong://game/index.html#thu")! }
         c.userContentController.add(self, name: "log")
@@ -99,7 +100,15 @@ final class GameController: UIViewController, WKNavigationDelegate, WKScriptMess
         decisionHandler(a.request.url?.scheme == "docduong" ? .allow : .cancel)
     }
     func userContentController(_ u: WKUserContentController, didReceive m: WKScriptMessage) {
-        if m.name == "rung" { light.impactOccurred(intensity: 0.7) } else { NSLog("DDLOG %@", String(describing: m.body)) }
+        if m.name == "anh" { share(m.body as? String ?? "") } else if m.name == "rung" { light.impactOccurred(intensity: 0.7) } else { NSLog("DDLOG %@", String(describing: m.body)) }
+    }
+    // Bưu thiếp: mở bảng chia sẻ của máy để người chơi lưu ảnh hoặc gửi cho bạn
+    private func share(_ s: String) {
+        guard let i = s.range(of: ","), let d = Data(base64Encoded: String(s[i.upperBound...])), let img = UIImage(data: d) else { return }
+        let a = UIActivityViewController(activityItems: [img], applicationActivities: nil)
+        a.popoverPresentationController?.sourceView = view
+        a.popoverPresentationController?.sourceRect = CGRect(x: view.bounds.midX, y: view.bounds.midY, width: 1, height: 1)
+        present(a, animated: true)
     }
     #if DEBUG
     // Chỉ có trong bản thử trên máy giả lập: chạy đoạn JS truyền vào lúc mở app
