@@ -20,6 +20,8 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         w.makeKeyAndVisible()
         window = w
     }
+    // Trở lại từ đa nhiệm: xin lại loa rồi bảo game dựng lại phần tiếng
+    func sceneDidBecomeActive(_ scene: UIScene) { (window?.rootViewController as? GameController)?.wakeSound() }
 }
 
 /// Đọc các file của game nằm sẵn trong app. Không có gì được tải từ mạng.
@@ -74,6 +76,22 @@ final class GameController: UIViewController, WKNavigationDelegate, WKScriptMess
         web.navigationDelegate = self
         view.addSubview(web)
         web.load(URLRequest(url: home))
+        let nc = NotificationCenter.default
+        nc.addObserver(self, selector: #selector(soundInterrupted(_:)), name: AVAudioSession.interruptionNotification, object: nil)
+        nc.addObserver(self, selector: #selector(soundReset), name: AVAudioSession.mediaServicesWereResetNotification, object: nil)
+    }
+    // Hết cuộc gọi, hết Siri, đổi loa: tiếng phải chạy lại
+    @objc private func soundInterrupted(_ n: Notification) {
+        guard let v = n.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt, AVAudioSession.InterruptionType(rawValue: v) == .ended else { return }
+        DispatchQueue.main.async { self.wakeSound() }
+    }
+    @objc private func soundReset() { DispatchQueue.main.async { self.wakeSound() } }
+    func wakeSound() {
+        guard isViewLoaded, web != nil else { return }
+        let s = AVAudioSession.sharedInstance()
+        try? s.setCategory(.ambient, mode: .default)
+        try? s.setActive(true)
+        for t in [0.15, 1.2] { DispatchQueue.main.asyncAfter(deadline: .now() + t) { [weak self] in self?.web.evaluateJavaScript("window.AMVE&&AMVE()", completionHandler: nil) } }
     }
     // Máy thiếu bộ nhớ có thể đóng phần vẽ: mở lại, game có nút Đi tiếp
     func webViewWebContentProcessDidTerminate(_ v: WKWebView) { v.load(URLRequest(url: home)) }
