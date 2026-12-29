@@ -18,7 +18,9 @@ jobs:
             case "$S" in
               "completed success") exit 0;;
               completed*) M=$(gh api "repos/$R/actions/runs/$ID/jobs" --jq '[.jobs[]|select(.name=="build")|.runner_name//""]|join("")')
-                if [ -n "$M" ]; then echo "Đã chạy trên máy $M mà hỏng, không chạy lại"; exit 1; fi
+                # máy rớt mạng giữa chừng thì bước cuối chưa kịp chạy: xếp hàng lại. Chạy tới bước cuối mà hỏng là lỗi thật
+                C=$(gh api "repos/$R/actions/runs/$ID/jobs" --jq '[.jobs[].steps[]|select(.name=="Ghi tóm tắt")|.conclusion//""]|join("")')
+                if [ -n "$M" ] && [ -n "$C" ]; then echo "Đã chạy trên máy $M mà hỏng, không chạy lại"; exit 1; fi
                 n=$((n+1)); [ $n -gt 8 ] && exit 1; echo "Xếp hàng lại lần $n"; gh api -X POST "repos/$R/actions/runs/$ID/rerun" || true; sleep 60;;
             esac
             sleep 45
