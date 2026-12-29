@@ -4,7 +4,7 @@ on:
   push:
     branches: [ios-doc-duong]
 permissions: { actions: write }
-concurrency: { group: canh-mac-doc-duong, cancel-in-progress: true }
+concurrency: { group: "canh-mac-doc-duong-${{ contains(github.event.head_commit.message, '[do]') }}", cancel-in-progress: true }
 jobs:
   canh:
     runs-on: ubuntu-latest

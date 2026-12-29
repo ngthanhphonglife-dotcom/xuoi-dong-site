@@ -1,10 +1,10 @@
 name: Dọc Đường TestFlight
-# Đẩy lên nhánh "ios-doc-duong": biên dịch, chạy thử trên iPhone giả lập, rồi gửi TestFlight nếu đã đủ khoá và app.
+# Đẩy lên nhánh "ios-doc-duong": đóng gói rồi gửi TestFlight. Lời ghi có [do] thì chỉ chạy thử trên iPhone giả lập (máy chip Apple), hai việc không chờ nhau.
 # Không bao giờ gửi duyệt App Store. Tóm tắt kết quả ghi vào nhánh "ios-doc-duong-log".
 on:
   push:
     branches: [ios-doc-duong]
-concurrency: { group: ios-doc-duong, cancel-in-progress: true }
+concurrency: { group: "ios-doc-duong-${{ contains(github.event.head_commit.message, '[do]') }}", cancel-in-progress: true }
 permissions: { contents: write }
 env: { LOG: /tmp/log, TEAM_ID: Q3F37WBCVU }
 jobs:
@@ -32,6 +32,7 @@ jobs:
           xcodegen generate
       - name: Chạy thử trên iPhone giả lập
         id: sim
+        if: ${{ contains(github.event.head_commit.message, '[do]') }}
         continue-on-error: true
         timeout-minutes: 25
         run: |
@@ -59,7 +60,7 @@ jobs:
             # thoát ra màn hình chính rồi vào lại: tiếng phải chạy lại
             AM="Snd_.start();setSv({me:'man',p:8,v:2,tien:150000,m:{day:1,bay:1,xem:1}});let cu,bo=0;setInterval(()=>{const c=Snd_.c;if(!c||document.hidden)return;if(c!==cu){cu=c;bo++;window.an_=c.createAnalyser();an_.fftSize=8192;Snd_.m.connect(an_)}const d=new Float32Array(8192);an_.getFloatTimeDomainData(d);let m=0;for(const v of d)m=Math.max(m,Math.abs(v));DDLOG('am thanh: '+c.state+', dong ho '+c.currentTime.toFixed(1)+', to nhat '+m.toFixed(3)+', bo '+bo)},1000)"
             chay 6-truoc-khi-thoat 12 -ddthu 1 -ddjs "$AM"
-            for i in 1 2; do xcrun simctl launch $D com.apple.Preferences > /dev/null 2>&1 || true; sleep 6; xcrun simctl spawn $D log emit "DDLOG --- vao lai lan $i" 2>/dev/null || true; xcrun simctl launch $D vn.docduong.game > /dev/null; sleep 8; done
+            for i in 1 2; do xcrun simctl launch $D com.apple.Preferences > /dev/null 2>&1 || true; sleep 6; xcrun simctl launch $D vn.docduong.game > /dev/null; sleep 8; done
             xcrun simctl io $D screenshot --type=jpeg $LOG/6-vao-lai.jpg > /dev/null 2>&1 || true
           fi
           kill $L || true
@@ -86,7 +87,8 @@ jobs:
         env: { K1: "${{ secrets.APPSTORE_KEY_ID }}", K2: "${{ secrets.APPSTORE_ISSUER_ID }}" }
         run: |
           grep DDLOG /tmp/dd.txt 2>/dev/null | grep -v 'performance.now' | sed 's/.*DDLOG/DDLOG/' | tail -110 >> $LOG/ket-qua.txt || true
+          NH=${{ contains(github.event.head_commit.message, '[do]') && 'ios-doc-duong-log-do' || 'ios-doc-duong-log' }}
           cd $LOG; for v in "$K1" "$K2"; do if [ -n "$v" ]; then sed -i '' "s/$v/***/g" ket-qua.txt; fi; done
           echo "Lan chay ${{ github.run_number }}, $(date -u +%FT%TZ), ${{ github.sha }}" >> ket-qua.txt
-          git init -q -b ios-doc-duong-log; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Lần chạy ${{ github.run_number }}"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ios-doc-duong-log
+          git init -q -b $NH; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Lần chạy ${{ github.run_number }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" $NH
