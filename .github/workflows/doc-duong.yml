@@ -9,7 +9,8 @@ permissions: { contents: write }
 env: { LOG: /tmp/log, TEAM_ID: Q3F37WBCVU }
 jobs:
   build:
-    runs-on: macos-26-intel # máy chip Apple hay hết chỗ giờ cao điểm
+    # Ghi [do] trong lời ghi: chỉ đo tốc độ trên máy chip Apple, không gửi TestFlight
+    runs-on: ${{ contains(github.event.head_commit.message, '[do]') && 'macos-latest' || 'macos-26-intel' }} # máy chip Apple hay hết chỗ giờ cao điểm
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -32,7 +33,7 @@ jobs:
       - name: Chạy thử trên iPhone giả lập
         id: sim
         continue-on-error: true
-        timeout-minutes: 15
+        timeout-minutes: 25
         run: |
           xcodebuild -project DocDuong.xcodeproj -scheme DocDuong -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/dd CODE_SIGNING_ALLOWED=NO build > /tmp/sim.txt 2>&1 || { echo "Bien dich: HONG" >> $LOG/ket-qua.txt; grep -E "error:" /tmp/sim.txt | sort -u | head -30 >> $LOG/ket-qua.txt; tail -5 /tmp/sim.txt >> $LOG/ket-qua.txt; exit 1; }
           echo "Bien dich: duoc" >> $LOG/ket-qua.txt; grep "warning:" /tmp/sim.txt | sort -u | head -8 >> $LOG/ket-qua.txt || true
@@ -56,7 +57,7 @@ jobs:
             chay 3b-kieu-cu 24 -ddthu 1 -ddjs "window.GIUCV=1;Object.keys(QS_).forEach(k=>delete QS_[k]);setSv({me:'sang',p:11,v:2,tien:150000,m:{},deco:'d-denlong',so:['c0']});${DO/TEN/ban hang kieu cu}"
             chay 4-ban-do 12 -ddthu 1 -ddjs "setSv({me:'man',p:2,v:2,tien:150000,m:{},so:['c0']});setTimeout(()=>document.querySelector('#bbd').click(),1500)"
           fi
-          kill $L || true; grep DDLOG /tmp/dd.txt | grep -v 'performance.now' | sed 's/.*DDLOG/DDLOG/' | tail -90 >> $LOG/ket-qua.txt || true
+          kill $L || true
       - name: Hỏi App Store Connect
         id: asc
         if: ${{ steps.prep.outputs.asc == 'yes' }}
@@ -64,7 +65,7 @@ jobs:
         run: |
           set -o pipefail; node tools/asc.mjs > /tmp/asc.txt 2>&1 && cat /tmp/asc.txt >> $LOG/ket-qua.txt || { grep -m3 "Error" /tmp/asc.txt >> $LOG/ket-qua.txt; echo "App Store Connect: HONG" >> $LOG/ket-qua.txt; exit 1; }
       - name: Ký và gửi TestFlight
-        if: ${{ steps.asc.outputs.app == 'yes' && steps.prep.outputs.game == 'yes' }}
+        if: ${{ steps.asc.outputs.app == 'yes' && steps.prep.outputs.game == 'yes' && !contains(github.event.head_commit.message, '[do]') }}
         env: { ASC_KEY_ID: "${{ secrets.APPSTORE_KEY_ID }}", ASC_ISSUER_ID: "${{ secrets.APPSTORE_ISSUER_ID }}", ASC_P8: "${{ secrets.APPSTORE_API_KEY_P8 }}" }
         run: |
           mkdir -p "$RUNNER_TEMP/keys"; printf '%s\n' "$ASC_P8" > "$RUNNER_TEMP/keys/k.p8"
@@ -79,6 +80,7 @@ jobs:
         if: always()
         env: { K1: "${{ secrets.APPSTORE_KEY_ID }}", K2: "${{ secrets.APPSTORE_ISSUER_ID }}" }
         run: |
+          grep DDLOG /tmp/dd.txt 2>/dev/null | grep -v 'performance.now' | sed 's/.*DDLOG/DDLOG/' | tail -110 >> $LOG/ket-qua.txt || true
           cd $LOG; for v in "$K1" "$K2"; do if [ -n "$v" ]; then sed -i '' "s/$v/***/g" ket-qua.txt; fi; done
           echo "Lan chay ${{ github.run_number }}, $(date -u +%FT%TZ), ${{ github.sha }}" >> ket-qua.txt
           git init -q -b ios-doc-duong-log; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Lần chạy ${{ github.run_number }}"
